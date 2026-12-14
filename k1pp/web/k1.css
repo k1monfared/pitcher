@@ -1,0 +1,134 @@
+/* k1 family web styles. Shared by every app page. Do not edit inside an app repo, change it in k1pp and sync.
+   Each app sets only --signal (its own accent for a drawing or a highlight) in its own small stylesheet. */
+:root {
+  color-scheme: light dark;
+  --paper: #fbfbfd;
+  --ink: #15171c;
+  --muted: #565c6b;
+  --tint: #eef0f8;
+  --line: #d9dcea;
+  --accent: #3b4cac;
+  --on-accent: #ffffff;
+  --signal: var(--accent);
+  --radius: 10px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1115;
+    --ink: #eceef5;
+    --muted: #a3a9ba;
+    --tint: #181b25;
+    --line: #2a2e3c;
+    --accent: #a9b8ff;
+    --on-accent: #0f1115;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 var(--font);
+  font-variant-numeric: tabular-nums;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.k1-skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--on-accent); padding: 0.6rem 1rem; z-index: 10; }
+.k1-skip:focus { left: 0; }
+.k1-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.k1-wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header */
+.k1-head { display: flex; gap: 1.25rem; align-items: flex-start; padding: 2.5rem 0 1.5rem; flex-wrap: wrap; }
+.k1-head img { width: 5rem; height: 5rem; border-radius: 1.2rem; flex: none; }
+.k1-head h1 { margin: 0; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; }
+.k1-head p { margin: 0.35rem 0 0; color: var(--muted); max-width: 34rem; }
+.k1-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem; }
+
+.k1-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0 1.1rem; border-radius: var(--radius);
+  border: 1.5px solid var(--accent); color: var(--accent);
+  font-weight: 600; text-decoration: none; background: transparent;
+}
+.k1-btn--solid { background: var(--accent); color: var(--on-accent); }
+
+/* Tabs. Without script every panel simply shows, one after the other. */
+.k1-tabs {
+  display: none;
+  position: sticky; top: 0; z-index: 5;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  margin: 0 -1.25rem; padding: 0 1.25rem;
+  overflow-x: auto; scrollbar-width: none;
+}
+.k1-tabs::-webkit-scrollbar { display: none; }
+.k1-js .k1-tabs { display: flex; }
+.k1-tab {
+  flex: 1 1 auto; min-height: 3rem; padding: 0 0.5rem; text-align: center;
+  font: inherit; font-size: 0.97rem; font-weight: 600; color: var(--muted);
+  background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px;
+  cursor: pointer; white-space: nowrap;
+}
+.k1-tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.k1-tab:hover { color: var(--ink); }
+.k1-panel { padding-top: 1.25rem; }
+/* With script, until it has chosen a tab only the first panel shows. Without script all of them show. */
+.k1-js:not(.k1-ready) .k1-panel + .k1-panel { display: none; }
+.k1-panel[hidden] { display: none; }
+@media (min-width: 48rem) { .k1-tabs { margin: 0; padding: 0; } }
+.k1-js .k1-panel > .k1-panel-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* Text */
+h2 { margin: 2.5rem 0 0.75rem; font-size: 1.6rem; line-height: 1.2; letter-spacing: -0.015em; font-weight: 650; }
+h3 { margin: 2rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; font-weight: 650; }
+p, li { max-width: 65ch; }
+ul, ol { padding-left: 1.3rem; }
+li { margin: 0.3rem 0; }
+.k1-muted { color: var(--muted); }
+code { background: var(--tint); padding: 0.1em 0.4em; border-radius: 6px; font-size: 0.92em; }
+pre { background: var(--tint); padding: 0.9rem 1rem; border-radius: var(--radius); overflow-x: auto; font-size: 0.9rem; }
+pre code { background: none; padding: 0; }
+.k1-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 1rem; margin: 1.5rem 0; }
+.k1-status { color: var(--muted); margin: 0 0 1rem; }
+
+/* Pictures */
+.k1-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.k1-shots figure { margin: 0; }
+.k1-shots img { width: 100%; height: auto; border-radius: 1rem; display: block; border: 1px solid var(--line); }
+.k1-shots figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
+
+/* Tables scroll sideways on a phone instead of squeezing */
+.k1-scroll { overflow-x: auto; margin: 1rem 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+th, td { text-align: left; padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 650; }
+.k1-scroll table { min-width: 28rem; }
+
+/* Folds: a list of rows, one line each, that open in place */
+details.k1-fold { border-bottom: 1px solid var(--line); }
+details.k1-fold > summary {
+  display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem;
+  cursor: pointer; list-style: none; font-weight: 600;
+}
+details.k1-fold > summary::-webkit-details-marker { display: none; }
+details.k1-fold > summary::before {
+  content: ""; width: 0.5rem; height: 0.5rem; flex: none;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(-45deg); transition: transform 0.15s;
+}
+details.k1-fold[open] > summary::before { transform: rotate(45deg); }
+details.k1-fold details.k1-fold { margin-left: 1rem; border-bottom: 0; border-top: 1px solid var(--line); }
+details.k1-fold details.k1-fold > summary { font-weight: 500; }
+details.k1-fold ul.k1-files { list-style: none; margin: 0 0 0.75rem 1.1rem; padding: 0; }
+.k1-files li { margin: 0; }
+.k1-files a { display: inline-block; padding: 0.4rem 0; }
+@media (prefers-reduced-motion: reduce) { details.k1-fold > summary::before { transition: none; } }
+
+/* Footer */
+.k1-foot { margin-top: 4rem; padding: 1.25rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.93rem; }
+.k1-foot p { margin: 0.5rem 0; }

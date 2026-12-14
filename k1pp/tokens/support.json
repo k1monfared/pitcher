@@ -1,0 +1,16 @@
+{
+  "about": {
+    "owner": "k1monfared",
+    "source": "Source code",
+    "issues": "Report an issue"
+  },
+  "support": {
+    "title": "Support {app}",
+    "intro": "{app} is free, with no ads or tracking. If it helps you, you can support its development. Sharing it or reporting a bug helps too.",
+    "links": [
+      { "name": "Ko-fi", "blurb": "One-time or monthly. No account needed.", "url": "https://ko-fi.com/k1monfared" },
+      { "name": "GitHub Sponsors", "blurb": "One-time or recurring, through GitHub.", "url": "https://github.com/sponsors/k1monfared" },
+      { "name": "Patreon", "blurb": "Ongoing monthly support.", "url": "https://www.patreon.com/cw/k1monfared" }
+    ]
+  }
+}

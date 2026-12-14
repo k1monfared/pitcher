@@ -1,0 +1,22 @@
+- Lessons learned #lessons
+    - 2026-12-14: imgedt's older publish script uploaded the signing key and its password to GitHub secrets
+        - Why it matters: the key left the owner's machine
+        - Rule now: signing stays local, release.sh never touches GitHub secrets
+    - 2026-12-14: the Garmin Connect IQ companion SDK is proprietary, so official F-Droid very likely rejects an app that includes it
+        - Rule now: keep the SDK out of the main app and ship it in a GitHub only add-on
+    - 2026-12-14: AllowedAPKSigningKeys pins in F-Droid recipes must not change for existing apps
+        - Why it matters: a different key means current users cannot update
+        - Rule now: adopt old keys into the key scheme only when the fingerprint matches
+
+- 2026-12-14 web pages #lesson
+    - The shared page styles and tab script live in web/. Put them into an app that serves its page from docs/ with: scripts/sync.sh APP_REPO --web-to docs/k1. The kit has to be committed first, sync copies the committed state
+    - The tab panels must not carry the hidden attribute in the html, the script hides them. Otherwise people without script cannot read two thirds of the page
+    - Test a page at 320 px wide for sideways scrolling, with script off and on, in dark mode, and by following a link into a tab such as page#install
+    - The Playwright browser can only save screenshots inside the folder it was started in, use a relative filename
+    - Pushing to an existing repo needs the owner's approval each time, prepare commits and hand over the push commands
+
+- 2026-12-14 add-on and settings #lesson
+    - The add-on is a bound service with a Messenger. A Kotlin service that uses Dispatchers.Main also needs kotlinx-coroutines-android, or it crashes on the first message
+    - Two classes that refer to each other through a lambda (a handler and the protocol core) need explicit types, or the Kotlin compiler reports a recursive type problem
+    - Keep the protocol in a class with no Android types so a plain JVM test can cover it
+    - The kit test settings_test.sh compares the Compose and views code with tokens/support.json after joining split string literals

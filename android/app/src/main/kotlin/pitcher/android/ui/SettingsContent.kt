@@ -20,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import k1pp.K1AboutSection
+import k1pp.K1SupportSection
 
 @Composable
 fun SettingsContent(vm: PitcherViewModel, modifier: Modifier = Modifier) {
@@ -42,6 +44,9 @@ fun SettingsContent(vm: PitcherViewModel, modifier: Modifier = Modifier) {
         modifier = modifier.fillMaxWidth().padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
+        K1AboutSection("pitcher", BuildConfig.VERSION_NAME, "pitcher")
+        HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
+
         Text("Playback", style = MaterialTheme.typography.titleMedium)
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -118,24 +123,19 @@ fun SettingsContent(vm: PitcherViewModel, modifier: Modifier = Modifier) {
         )
         Button(onClick = { vm.startOnboarding() }) { Text("Replay the tour") }
 
-        if (BuildConfig.SUPPORT_LINKS) {
-            HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
-            SupportLinksSection(onOpen = { url ->
-                runCatching {
-                    context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
-                }
-            })
-        }
-
         HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
 
-        Text("pitcher ${BuildConfig.VERSION_NAME} for Android", style = MaterialTheme.typography.bodySmall)
         Text(
             "Offline only. This app requests no network permission. Free software under " +
                 "the GPL-3.0.",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+
+        if (BuildConfig.SUPPORT_LINKS) {
+            HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
+            K1SupportSection("pitcher")
+        }
     }
 }
 

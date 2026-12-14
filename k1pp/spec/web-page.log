@@ -1,0 +1,20 @@
+- Web page for an app, the k1 family layout #spec
+    - Purpose: every app has one page in docs/ with the same bones, so people who know one page can use any other
+    - Files in the app repo
+        - docs/index.html: the page, written by hand, with the downloads filled in by the app's own script from a data file
+        - docs/NAME.css: only what is special to this app, at least the --signal color
+        - docs/k1/k1.css and docs/k1/k1.js: copies of web/ from this kit, put there by sync.sh with --web-to docs/k1, never edited in the app
+    - Page order
+        - Skip link, then the header: icon, app name, one plain sentence, two buttons (source code, support)
+        - Tabs, one for each way to get or use the app, for example phone app, watch add-on, watch app. Tabs are a row of buttons with role tab and the url hash picks one, so every tab has its own link
+        - Inside a tab: status line, what it does, how to get it, how to use it, limits
+        - Below the tabs and shared by all: Support, then the footer with the license and the trademark notice if needed
+    - Rules
+        - Phone first: one column, 44 px or taller tap targets, tables scroll sideways inside .k1-scroll, no horizontal page scroll at 320 px wide
+        - Colors come from tokens/colors.json through the css variables, light and dark follow the system
+        - No web fonts, no trackers, no third party requests
+        - Without script every panel shows one after the other, with it the tabs work
+        - A tab only says what exists today. Something that is not released says so in its status line
+        - No emojis, no numbered markers unless the content is a sequence, no all caps labels
+        - Reduced motion is respected, the only motion is what answers a tap
+    - Per app adjustments allowed: the --signal color, the drawing in the header or hero, which tabs there are, the words

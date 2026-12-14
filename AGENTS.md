@@ -110,3 +110,7 @@ All FOSS.
 When launching the dev or production server, do not fail on a busy port. Start from 7373,
 scan upward for the next free port, bind it, and report both the localhost URL and the LAN
 URL. Build this into the launcher, not as a one-off.
+
+## The k1 app family
+
+The `k1pp/` folder is copied from the shared kit at github.com/k1monfared/k1pp. Do not edit it here. Change the kit, commit it, and run `scripts/sync.sh` from the kit on this repo. The Android About and Support sections of Settings come from `k1pp/android/compose` (see `k1pp/spec/settings.log`), and `k1pp/playbook/playbook.log` says how to do releases, signing and the web page.

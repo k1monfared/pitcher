@@ -1,0 +1,17 @@
+- Settings: About and Support #spec
+    - Every k1 app has the same About section first and the same Support section last in Settings. What is in between is the app's own
+    - The words and links come from tokens/support.json. The code in android/ must say the same, tests/settings_test.sh fails when it does not
+    - About
+        - Heading About
+        - The app name, then Version and the number. The number is read from the build (BuildConfig.VERSION_NAME), never typed
+        - Two buttons: Source code (github.com/k1monfared/REPO) and Report an issue (REPO/issues)
+    - Support
+        - Heading Support and the app name
+        - One short paragraph, then one tappable card for each way to support: name, one line, an arrow
+        - Each card opens its page in the browser. No account, no sign in, nothing sent from the app
+        - An app that must hide it in some build (a store policy) decides that in its own code. The section itself has no switch
+    - Using it
+        - Compose apps: android/compose/K1Settings.kt gives K1AboutSection(appName, version, repo) and K1SupportSection(appName)
+        - View apps: android/views/K1Settings.java gives K1Settings.about(...) and K1Settings.support(...), pass the app's own colors
+        - Add the synced folder to the app's sources, for example java.srcDir("../../k1pp/android/compose") in Gradle. F-Droid builds it from the repo like any other source
+        - Never edit the copy under the app's k1pp/ folder. Change the kit, commit it, run scripts/sync.sh APP_REPO

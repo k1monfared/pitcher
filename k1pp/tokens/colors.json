@@ -1,0 +1,6 @@
+{
+  "note": "Source of truth for the family colors. web/k1.css repeats these values, tests/tokens_test.sh checks they agree. Android uses the same hues in its fixed palette.",
+  "light": { "paper": "#fbfbfd", "ink": "#15171c", "muted": "#565c6b", "tint": "#eef0f8", "line": "#d9dcea", "accent": "#3b4cac", "on-accent": "#ffffff" },
+  "dark":  { "paper": "#0f1115", "ink": "#eceef5", "muted": "#a3a9ba", "tint": "#181b25", "line": "#2a2e3c", "accent": "#a9b8ff", "on-accent": "#0f1115" },
+  "signal": { "metronome": { "light": "#ff5a00", "dark": "#ff7a2e" } }
+}

@@ -18,6 +18,9 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // The shared About and Support sections, synced from the k1pp kit into the repo.
+    sourceSets.getByName("main").java.srcDir("../../k1pp/android/compose")
+
     signingConfigs {
         val keystorePath = System.getenv("PITCHER_KEYSTORE")
         if (keystorePath != null) {

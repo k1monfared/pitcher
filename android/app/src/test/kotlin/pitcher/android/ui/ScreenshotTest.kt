@@ -221,7 +221,7 @@ class ScreenshotTest {
         compose.setContent {
             ModernTheme {
                 Box(modifier = Modifier.background(Color(0xFF14141A)).padding(20.dp)) {
-                    SupportLinksSection(onOpen = {})
+                    k1pp.K1SupportSection("pitcher")
                 }
             }
         }

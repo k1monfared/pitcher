@@ -1,0 +1,72 @@
+- K1 app playbook #playbook
+    - Purpose: tell an LLM how to set up, design, sign, release and publish an app of the K1 family
+    - Source of truth for the design: the spec in k1pp/spec and the tokens in k1pp/tokens, copied into each app repo by scripts/sync.sh
+    - Follow it, and fix it when it is wrong (see "When to update this playbook")
+
+- New app checklist
+    - [] Create the repo, GPL-3.0-only, AGENTS.md as the single source of instructions, CLAUDE.md as the one line @AGENTS.md
+    - [] Copy scripts/app.env.example to k1pp.app.env in the app repo and fill in every variable
+    - [] Run k1pp/scripts/sync.sh APP_REPO_DIR to bring in tokens, web, spec and playbook
+    - [] Point the app AGENTS.md at k1pp/playbook/playbook.log
+    - [] Create the signing key (see Keys) before the first release, and record its fingerprint as EXPECTED_SHA256
+    - [] Version shown in Settings comes from the build, never hardcoded
+    - [] Add fastlane/metadata/android/en-US/changelogs/VERSIONCODE.txt for every release
+    - [] Keep STATUS.log and the docs in loglog format
+
+- Design
+    - Shared mood, feel and look come from k1pp/spec (screen layouts, icon family rules) and k1pp/tokens (colors, type scale, spacing)
+    - Shapes are free, colors are matched where they do not hurt contrast or readability
+    - Never invent UI. Ask the owner what a screen should show before building it
+    - Grouped options follow the approved pattern: a lightly tinted block with a thin left rule under the toggle that owns them, shown with a short fade and expand
+
+- Keys
+    - One key per app at ~/.config/k1-keys/APP/release.jks, folders mode 700, key file mode 600
+    - The password lives in pass at k1-keys/APP, the key alias equals APP
+    - scripts/keys.sh create APP makes a new key, fingerprint APP prints the certificate SHA-256, adopt APP FILE EXPECTED_SHA256 moves an old key into the scheme only when the fingerprint matches, backup DEST copies the folder with rsync
+    - Never print, log or commit a key or a password
+    - Never change the signing key of a published app, existing users could no longer update
+    - The owner holds all key contents. Claude never reads or moves a real key without being asked
+
+- Release
+    - Run scripts/release.sh from the app repo. The default is a dry run: clean tree check, tag check, key check, build, apksigner verify, fingerprint check, release notes
+    - Read the dry run output first. Fix anything it stops on
+    - The owner runs release.sh --publish, which tags, pushes only the tag and runs gh release create with the APK and a sha256 file
+    - Signing is local. Never put a key or password into GitHub secrets
+    - Run the tests before every release
+
+- F-Droid
+    - Phone apps only, and only without proprietary libraries or anything fetched outside the repo at build time
+    - Write the recipe in fdroid/APPID.yml with the license, source and issue links, Builds and UpdateCheckMode
+    - Pin AllowedAPKSigningKeys to the app's certificate fingerprint and never change the pin of an existing app
+    - Check the recipe with a local fdroid build before asking anyone
+    - Opening the merge request on fdroiddata is the owner's decision
+
+- Web page
+    - One page per app on GitHub Pages in the app repo, sharing the CSS in k1pp/web, adjusted a little to the niche
+    - Link the GitHub release and F-Droid
+    - No emojis in web design, use text labels or SVG icons
+
+- Settings screen
+    - Read spec/settings.log. Use the shared About section first and the shared Support section last, do not rebuild them
+    - Put the synced android/ source folder into the app's sources, and pass the version from the build
+
+- Add-on pattern for proprietary SDKs
+    - Keep the main app free of proprietary SDKs so it can go to F-Droid
+    - Put the SDK in a separate small APK signed with the same key, released on GitHub only
+    - The main app finds and links to the add-on, and they talk over a signature protected channel
+    - Three Gradle modules: link (the shared protocol, no SDK), app (the main app, depends on link) and addon (the SDK and a bound Messenger service). Metronome is the worked example in android/
+    - The add-on service needs a signature permission that both apps declare, and the main app lists the add-on package in queries
+    - Both APKs read one version file and are signed with the same key by release.sh, so the permission works
+    - Check the SDK license terms on redistribution before shipping an add-on
+
+- When to update this playbook
+    - Whenever something here turns out wrong, unclear or missing while doing real work
+    - Fix the text in playbook.log and add a dated entry to lessons.log saying what happened and why
+    - Update the playbook in k1pp first, then run sync.sh for every app repo
+    - Keep the writing style of the owner: no em dashes, no en dashes, no semicolons
+
+- Web page steps #playbook
+    - Read spec/web-page.log, copy the structure of an existing app page, set only the --signal color and the words
+    - Run scripts/sync.sh APP_REPO --web-to docs/k1 after every kit change, and sync.sh --check to prove the copy is current
+    - Fill any generated lists from the app's data file, never type them by hand
+    - Look at it at 390 px and 1280 px, in light and dark, before handing it over
