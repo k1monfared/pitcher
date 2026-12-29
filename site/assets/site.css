@@ -602,6 +602,37 @@ th {
   font-weight: 550;
 }
 
+/* ---------- Support ---------- */
+
+.support-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.support-links a {
+  flex: 1 1 240px;
+  padding: 14px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 550;
+}
+
+.support-links a:hover {
+  text-decoration: none;
+  border-color: var(--accent);
+}
+
+.support-links span {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
 /* ---------- Footer ---------- */
 
 footer.site {
