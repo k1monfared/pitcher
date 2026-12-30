@@ -44,7 +44,7 @@ Narration, captions and assembly happen afterwards from `clips/<id>.json` (see R
 
 | id | Shows | Variations |
 |---|---|---|
-| imgedt-gallery | The three views (photos, albums, folders), zoom the grid, the marks on thumbnails | |
+| imgedt-gallery | The three views (Browse, Albums, All photos), pinch for 2 to 6 across, the date handle, the marks on thumbnails | |
 | imgedt-several | Pick several photos, action bar, move and delete | Picking inside the editor |
 | imgedt-together | Edit several photos together; copy and paste edits | |
 | imgedt-adjust | Sliders (exposure, contrast, warmth...), hold to compare, reset the tab | Shadow and highlight tints |
