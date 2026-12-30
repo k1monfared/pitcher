@@ -18,10 +18,10 @@ that drove the emulator and recorded the screen on k76.
 
 ## Voice
 
-The narration uses [Kokoro-82M](https://github.com/hexgrad/kokoro), voice `af_heart` by default,
+The narration uses [Kokoro-82M](https://github.com/hexgrad/kokoro), voice `af_bella` by default,
 through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). The model and its voices are
 Apache-2.0, so the clips can be used anywhere, Patreon included. kokoro-onnx is MIT.
-Other voices are a flag away: `--voice af_bella`, `--voice bf_emma`.
+Other voices are a flag away: `--voice af_heart`, `--voice bf_emma`.
 
 ## Build a clip
 

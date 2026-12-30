@@ -276,7 +276,7 @@ def build(spec_path, voice, speed, out_dir):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("specs", nargs="+")
-    p.add_argument("--voice", default="af_heart")
+    p.add_argument("--voice", default="af_bella")
     p.add_argument("--speed", type=float, default=0.95)
     p.add_argument("--out", default=str(ROOT / "videos" / "out"))
     args = p.parse_args()
