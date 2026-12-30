@@ -1,0 +1,7 @@
+metronome-6-seven-eight 1000 beats 9 median 1 worst -40 ms
+metronome-6-seven-eight 1250 beats 10 median -9 worst 19 ms
+metronome-6-seven-eight 2700 beats 5 median 1 worst 32 ms
+metronome-6-seven-eight 2100 beats 8 median 1 worst 30 ms
+metronome-9-watch-settings 2700 beats 3 median 8 worst 20 ms
+metronome-10-land-on-the-beat 2700 beats 10 median 16 worst 36 ms
+metronome-10-land-on-the-beat 1000 beats 7 median -14 worst -47 ms

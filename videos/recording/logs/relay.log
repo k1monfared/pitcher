@@ -1,0 +1,115 @@
+1798593209.62 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593211.97 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593215.34 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593239.66 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593239.68 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593240.58 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593242.02 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593242.02 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593242.08 phone->watch {"m":2}
+1798593242.08 watch->phone {"bpm":130, "m":4, "beats":4, "running":1}
+1798593245.40 phone->watch {"m":3}
+1798593245.40 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593289.76 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593289.76 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593293.37 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593293.37 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593293.44 phone->watch {"m":2}
+1798593293.44 watch->phone {"bpm":120, "m":4, "beats":4, "running":1}
+1798593298.40 phone->watch {"m":3}
+1798593298.40 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593300.83 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593300.84 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593300.90 phone->watch {"m":2}
+1798593300.91 watch->phone {"bpm":120, "m":4, "beats":4, "running":1}
+1798593306.39 phone->watch {"m":3}
+1798593306.39 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593311.24 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593311.25 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593315.32 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593315.33 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593317.17 phone->watch {"m":1,"version":1,"bpm":130,"beats":5,"pattern":[2,1,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593317.17 watch->phone {"bpm":130, "m":4, "beats":5, "running":0}
+1798593319.21 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593319.21 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593374.84 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593374.84 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593378.47 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593378.48 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593378.54 phone->watch {"m":2}
+1798593378.54 watch->phone {"bpm":120, "m":4, "beats":4, "running":1}
+1798593383.49 phone->watch {"m":3}
+1798593383.49 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593385.93 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593385.94 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593386.01 phone->watch {"m":2}
+1798593386.01 watch->phone {"bpm":120, "m":4, "beats":4, "running":1}
+1798593391.45 phone->watch {"m":3}
+1798593391.45 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593396.34 phone->watch {"m":1,"version":1,"bpm":120,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593396.35 watch->phone {"bpm":120, "m":4, "beats":4, "running":0}
+1798593400.43 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593400.44 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593402.26 phone->watch {"m":1,"version":1,"bpm":130,"beats":5,"pattern":[2,1,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593402.27 watch->phone {"bpm":130, "m":4, "beats":5, "running":0}
+1798593404.07 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593404.08 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593406.11 phone->watch {"m":1,"version":1,"bpm":130,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593406.11 watch->phone {"bpm":130, "m":4, "beats":4, "running":0}
+1798593406.17 phone->watch {"m":2}
+1798593406.17 watch->phone {"bpm":130, "m":4, "beats":4, "running":1}
+1798593410.15 phone->watch {"m":1,"version":1,"bpm":140,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593410.15 watch->phone {"bpm":140, "m":4, "beats":4, "running":1}
+1798593413.19 phone->watch {"m":3}
+1798593413.19 watch->phone {"bpm":140, "m":4, "beats":4, "running":0}
+1798593445.12 phone->watch {"m":1,"version":1,"bpm":140,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593445.12 watch->phone {"bpm":140, "m":4, "beats":4, "running":0}
+1798593628.72 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593628.72 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593631.16 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593631.17 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593631.22 phone->watch {"m":2}
+1798593631.23 watch->phone {"bpm":210, "m":4, "beats":7, "running":1}
+1798593640.18 phone->watch {"m":3}
+1798593640.19 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593730.74 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593730.74 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593733.17 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593733.17 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593733.24 phone->watch {"m":2}
+1798593733.25 watch->phone {"bpm":210, "m":4, "beats":7, "running":1}
+1798593742.19 phone->watch {"m":3}
+1798593742.19 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593944.01 phone->watch {"m":1,"version":1,"bpm":100,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593944.02 watch->phone {"bpm":100, "m":4, "beats":4, "running":0}
+1798593990.20 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593990.20 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593992.64 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798593992.65 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798593992.70 phone->watch {"m":2}
+1798593992.70 watch->phone {"bpm":210, "m":4, "beats":7, "running":1}
+1798594001.67 phone->watch {"m":3}
+1798594001.67 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594076.15 watch->phone {"bpm":210, "m":4, "beats":7, "running":1}
+1798594081.61 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594141.81 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594269.82 phone->watch {"m":1,"version":1,"bpm":100,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798594269.82 watch->phone {"bpm":100, "m":4, "beats":4, "running":0}
+1798594316.02 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798594316.03 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594318.44 phone->watch {"m":1,"version":1,"bpm":210,"beats":7,"pattern":[2,0,0,1,0,1,0],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798594318.44 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594318.50 phone->watch {"m":2}
+1798594318.50 watch->phone {"bpm":210, "m":4, "beats":7, "running":1}
+1798594327.48 phone->watch {"m":3}
+1798594327.49 watch->phone {"bpm":210, "m":4, "beats":7, "running":0}
+1798594367.67 phone->watch {"m":1,"version":1,"bpm":110,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798594367.67 watch->phone {"bpm":110, "m":4, "beats":4, "running":0}
+1798594375.47 phone->watch {"m":1,"version":1,"bpm":110,"beats":4,"pattern":[2,1,1,1],"feedback":2,"primaryTone":0,"secondaryTone":3,"vibration":100,"step":1}
+1798594375.47 watch->phone {"bpm":110, "m":4, "beats":4, "running":0}
+1798594375.52 phone->watch {"m":2}
+1798594375.53 watch->phone {"bpm":110, "m":4, "beats":4, "running":1}
+1798594396.98 phone->watch {"m":3}
+1798594396.99 watch->phone {"bpm":110, "m":4, "beats":4, "running":0}
+1798594500.10 watch->phone {"bpm":110, "m":4, "beats":4, "running":1}
+1798594505.57 watch->phone {"bpm":110, "m":4, "beats":4, "running":0}

@@ -1,0 +1,104 @@
+INFO         | Android emulator version 36.4.10.0 (build_id 15004761) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath /home/k1/Android/Sdk/system-images/android-35/default/x86_64/
+INFO         | Guest GLES Driver: Auto (ext controls)
+WARNING      | Your GPU drivers may have a bug. Switching to software rendering.
+INFO         | emuglConfig_init: vulkan_mode_selected:lavapipe gles_mode_selected:swangle
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `imgedt_docs` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `imgedt_docs` are met
+WARNING      | File System is not ext4, disable QuickbootFileBacked feature
+INFO         | Storing crashdata in: /tmp/android-k1/emu-crash-36.4.10.db, detection is enabled for process: 1237360
+INFO         | Initializing gfxstream backend
+INFO         | android_startOpenglesRenderer: gpu info
+INFO         | 
+INFO         | initIcdPaths: ICD set to 'lavapipe', using Lavapipe ICD
+INFO         | Setting ICD filenames for the loader = /home/k1/Android/Sdk/emulator/lib64/vulkan/lvp_icd.json
+INFO         | SharedLibrary::open for [/home/k1/Android/Sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so]
+INFO         | SharedLibrary::open for [/home/k1/Android/Sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so.1]
+INFO         | SharedLibrary::open for [/home/k1/Android/Sdk/emulator/lib64/vulkan/libvulkan.so]
+INFO         | Added library: /home/k1/Android/Sdk/emulator/lib64/vulkan/libvulkan.so
+INFO         | Selecting Vulkan device: llvmpipe (LLVM 21.0.0, 256 bits), Version: 1.4.318
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+libunwind: __unw_add_dynamic_fde: bad fde: FDE is really a CIE
+INFO         | SharedLibrary::open for [libX11]
+INFO         | SharedLibrary::open for [libX11-xcb]
+WARNING      | Could not open libX11-xcb.so, try libX11-xcb.so.1
+INFO         | SharedLibrary::open for [libX11-xcb.so.1]
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: false
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     ASTC LDR emulation mode: Gpu
+INFO         |     enable ETC2 emulation: true
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         | Graphics Adapter Vendor Google (Google Inc.)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (Google SwiftShader)
+INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+ERROR        | Setting read-only feature 'GLAsyncSwap' to '0'
+INFO         | Feature 'GLAsyncSwap' (50) is overridden to 'disabled'
+INFO         | Sending adb public key [QAAAAAfUDydJpgBfhG4906D1jjI5/FYobQtzgskewb67KRa78WDZPkfu2W2KyGSbGtdOQhmwf7S4OQyk2jdeH1S78pgKY5UwfNCBTRt+CiCDXJ52qv8Re+zOi3Sio4jzPBDTgwn2+K+tb7ee7QYxcOKk1jV5LTZfRvo7ciNaxd5QRgU0IXIDx3f+9p3yQVjlS4GpfrSUQn4ZedN6o/j0LMkgt7i4vvUAvUf4+O4X+Dc8xGJOBK08AhGF9n0x5Oi8Q1+TymO06m2rn5vtV8TUk4lZyOmJMcD9N2JxbTUvjqsIbjldVcjyXkhUC5B77Ec5Z+CXvZ1hbMMtOFNxrq5UkSCsvkygvyPR5pCEzEzOd4Boe7ECPVhtPPm9YrqORecGzCYdFb0iaEgCstLtLoOj8U5KMgF6E7YJ9ZTeqNvblTUlGsdttC5DGH3CYhMjCbRYBF08HlcU8U0tkOg4gMKua9pjHWCeIPhlR11aDm2tu7xA3Y7KPQ3E083OE6bsLxYRro+rPquq1cUt8IYNsbtuMjkRG/NosrweQv5u5eMI0aGJIrU6Gqpra4tCSh/6N/8Yh8mM47YWYoLrjiV5sjUtaQpMDJTEmVlwJrB8bg8BoyuhqbLdUpUt7lKFDeQ1jJJ58TCE7JRD98GlU6GHGOp220BiUyLwH5yqWJhg3nLqELIiLExpOD16SwEAAQA= k1@unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.debug.sf.nobootanimation=1
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196608
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAAfUDydJpgBfhG4906D1jjI5/FYobQtzgskewb67KRa78WDZPkfu2W2KyGSbGtdOQhmwf7S4OQyk2jdeH1S78pgKY5UwfNCBTRt+CiCDXJ52qv8Re+zOi3Sio4jzPBDTgwn2+K+tb7ee7QYxcOKk1jV5LTZfRvo7ciNaxd5QRgU0IXIDx3f+9p3yQVjlS4GpfrSUQn4ZedN6o/j0LMkgt7i4vvUAvUf4+O4X+Dc8xGJOBK08AhGF9n0x5Oi8Q1+TymO06m2rn5vtV8TUk4lZyOmJMcD9N2JxbTUvjqsIbjldVcjyXkhUC5B77Ec5Z+CXvZ1hbMMtOFNxrq5UkSCsvkygvyPR5pCEzEzOd4Boe7ECPVhtPPm9YrqORecGzCYdFb0iaEgCstLtLoOj8U5KMgF6E7YJ9ZTeqNvblTUlGsdttC5DGH3CYhMjCbRYBF08HlcU8U0tkOg4gMKua9pjHWCeIPhlR11aDm2tu7xA3Y7KPQ3E083OE6bsLxYRro+rPquq1cUt8IYNsbtuMjkRG/NosrweQv5u5eMI0aGJIrU6Gqpra4tCSh/6N/8Yh8mM47YWYoLrjiV5sjUtaQpMDJTEmVlwJrB8bg8BoyuhqbLdUpUt7lKFDeQ1jJJ58TCE7JRD98GlU6GHGOp220BiUyLwH5yqWJhg3nLqELIiLExpOD16SwEAAQA= k1@unknown
+INFO         |   androidboot.qemu.avd_name=imgedt_docs
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4202496
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=1080x2400
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR36X4X10X0
+INFO         |   androidboot.vbmeta.digest=602b0c809848f3be570a96601071931225108ec3b3739d99a1dc41db38efe83c
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6720
+INFO         |   androidboot.veritymode=enforcing
+WARNING: cannnot unmap ptr 0x766e46201000 as it is in the protected range from 0x766d86200000 to 0x766e46400000
+INFO         | Monitoring duration of emulator setup.
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+INFO         | setDisplayActiveConfig 0
+INFO         | Loading snapshot 'default_boot'...
+WARNING      | Device 'cache' does not have the requested snapshot 'default_boot'
+
+WARNING      | Failed to load snapshot 'default_boot'
+USER_INFO    | The emulator is performing a cold boot without a saved state because there's no snapshot and you have configured it not to save on exit.
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Boot completed in 17986 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+INFO         | Wait for emulator (pid 1237360) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+USER_INFO    | Snapshots have been disabled by the user, save request is ignored.
+INFO         | Saving snapshot 'default_boot' using 1 ms
+ERROR        | stop: Not implemented
+WARNING      | Emulator client has not yet been configured.. Call configure me first!

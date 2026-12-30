@@ -1,0 +1,7 @@
+switch [('', (725, 1483, 862, 1609), True, 'View'), ('', (725, 1656, 862, 1782), True, 'View')]
+[('play', 45.61296725273132), ('one', 57.25182890892029), ('stop', 66.28036975860596)]
+pitcher-4-loops 70.4 s 1170 KB
+menu ['save file', 'share', 'rename', 'remove']
+save [('Close sheet', (0, 0, 1080, 1200)), ('Drag handle', (498, 1258, 582, 1269)), ('Save as a file', (53, 1327, 420, 1411)), ('+100c', (53, 1411, 156, 1464)), ('Folder: Music/pitcher (default)', (53, 1497, 843, 1623)), ('change', (875, 1533, 995, 1586)), ('Blue Lantern - +100', (53, 1757, 774, 1925)), ('File name', (95, 1757, 239, 1799)), ('.', (790, 1793, 811, 1888)), ('wav', (895, 1707, 961, 1741)), ('mp3', (891, 1752, 965, 1800)), ('m4a', (891, 1814, 964, 1867)), ('opus', (887, 1881, 969, 1929)), ('Only the enabled loops', (116, 2096, 494, 2149)), ('edit loops', (834, 2096, 995, 2149)), ('At the current speed (playing at 1x)', (116, 2222, 696, 2275))]
+pitcher-5-library-settings 66.7 s 1555 KB
+DONE

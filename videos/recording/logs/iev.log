@@ -1,0 +1,7 @@
+imgedt-1-intro 28.0 s 1567 KB
+imgedt-2-adjust 31.5 s 1405 KB
+imgedt-3-crop-draw 33.7 s 1917 KB
+('Undo', (758, 2037, 914, 2122), True, 'TextView') [('Browse', (10, 21, 228, 115)), ('Albums', (228, 21, 451, 115)), ('All photos', (451, 21, 721, 115)), ('Photo', (0, 136, 356, 492)), ('Photo', (361, 136, 717, 492)), ('Photo', (722, 136, 1078, 492)), ('Edited photo', (0, 497, 356, 853)), ('Photo', (361, 497, 717, 853)), ('Edited photo', (722, 497, 1078, 853)), ('Photo', (0, 858, 356, 1214)), ('Edited photo', (361, 858, 717, 1214)), ('Photo', (722, 858, 1078, 1214)), ('Photo', (0, 1219, 356, 1575)), ('Photo', (361, 1219, 717, 1575))]
+imgedt-4-albums 34.0 s 2313 KB
+imgedt-5-tips 54.3 s 3760 KB
+DONE

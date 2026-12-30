@@ -1,0 +1,10 @@
+before Uid mode: MANAGE_MEDIA: deny
+MANAGE_MEDIA: deny; time=+5m56s405ms ago; rejectTime=+1m5s904ms ago
+mm [('ImgEdt', (456, 901, 624, 963)), ('0.6.0', (499, 979, 582, 1022)), ('Allow app to manage media', (63, 1111, 735, 1173)), ('If allowed, this app can modify or delete media fi', (63, 1367, 1038, 1516)), ('Navigate up', (43, 170, 106, 233)), ('Media management apps', (64, 406, 1037, 638))]
+now Uid mode: MANAGE_MEDIA: allow
+MANAGE_MEDIA: deny; time=+6m32s688ms ago; rejectTime=+1m42s187ms ago
+ex [('Export backup', (133, 1033, 947, 1104)), ('Include original photos (much larger)', (70, 1125, 1010, 1251)), ('CANCEL', (576, 1262, 778, 1404)), ('EXPORT', (778, 1262, 978, 1404))]
+save [('Downloads', (189, 155, 453, 226)), ('New folder', (827, 128, 954, 254)), ('More options', (954, 128, 1080, 254)), ('imgedt-backup-2026-12-29.zip', (196, 1035, 497, 1086)), ('1.83 kB', (196, 1086, 302, 1129)), ('6:14\u202fPM', (313, 1086, 431, 1129)), ('imgedt-backup-2026-12-29.zip', (189, 2152, 801, 2270)), ('SAVE', (812, 2148, 1043, 2274))]
+after True
+imgedt-8-settings 62.5 s 2688 KB
+DONE

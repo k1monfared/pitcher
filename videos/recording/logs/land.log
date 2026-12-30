@@ -1,0 +1,15 @@
+{1: (174, 1168), 2: (295, 1168), 3: (416, 1168), 4: (537, 1168), 5: (658, 1168), 6: (779, 1168), 7: (903, 1168)}
+{1: 'accent', 2: 'silent', 3: 'silent', 4: 'normal', 5: 'silent', 6: 'normal', 7: 'silent'}
+metronome-6-seven-eight 58.6 s
+[('both', 2.601288080215454), ('-20', 12.421146154403687), ('-20', 13.767785787582397), ('-20', 15.105639457702637), ('-20', 16.445104360580444), ('-20', 17.7851665019989), ('stop', 24.125000476837158), ('play', 35.41597628593445), ('+20', 42.93815088272095), ('+20', 44.325748682022095), ('+20', 45.693238735198975), ('+20', 47.06154465675354), ('stop2', 55.42880129814148)]
+metronome-10-land-on-the-beat 59.8 s
+metronome-9-watch-settings 46.6 s 1109 KB
+Traceback (most recent call last):
+  File "/home/k1/patreon-media/mapc.py", line 12, in <module>
+    n=find('Import',True) or find('Library',True); t(*center(n),2)
+                                                      ^^^^^^^^^
+  File "/home/k1/patreon-media/rec.py", line 71, in center
+    def center(n): return (n[1][0]+n[1][2])//2,(n[1][1]+n[1][3])//2
+                           ~^^^
+TypeError: 'NoneType' object is not subscriptable
+DONE

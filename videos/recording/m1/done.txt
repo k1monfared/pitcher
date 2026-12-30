@@ -1,0 +1,11 @@
+pitcher-4-loops|loop two parts of a song, name the loops and a bookmark, then repeat them all or just one
+pitcher-5-library-settings|the library, importing a song, saving a pitch as a file, and the settings
+metronome-5-connector|control the Garmin watch from the phone: send a tempo, start and stop, play on both, and let the watch follow
+metronome-6-seven-eight|set up 7/8 as 3+2+2, with the accent on 1, normal beats on 4 and 6 and the rest silent, on phone and watch
+metronome-7-settings|phone settings: vibration method, keep screen on, beat colors, backup
+metronome-8-watch-setup|get the phone and a Garmin watch talking: the add-on, the watch app, the Watch tab
+metronome-9-watch-settings|settings on the watch: feedback, tones, vibration strength, tempo step, Water mode
+metronome-10-land-on-the-beat|shift the clicks by 5 or 20 ms to line up the phone with the watch, or with a song playing nearby
+imgedt-6-together|pick several photos, change light and color for all of them at once, and undo any one of them
+imgedt-7-text-stickers|add text, a sticker and a shape to a photo, then straighten a page photographed at an angle
+imgedt-8-settings|gallery zoom, saving without being asked each time, exporting a backup, replaying the tour

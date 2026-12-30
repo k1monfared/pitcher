@@ -1,0 +1,7 @@
+speed ['1x']
+['Library', 'Blue Lantern', '+1', '+10', '+100', 'up a major second', '+199', 'cents', '-1', '-10', '-100', 'bookmark', 'tuner', 'follow']
+pitcher-2-features 32.2 s 699 KB
+speed ['1x']
+MISSING hold -150c
+TIMEOUT save file ['Library', 'Blue Lantern', '+1', '+10', '+100', 'down an octave', '-1200', 'cents', '-1', '-10', '-100', 'bookmark', 'tuner', 'follow', 'snap', '0:00', '0:10', '0:20', '0:31', '0:41', '-5s', 'Play', '+5s', 'speed', '1x']
+DONE

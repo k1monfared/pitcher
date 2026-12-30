@@ -1,0 +1,10 @@
+from rec import *
+sh('am force-stop com.google.android.documentsui; am force-stop com.android.documentsui'); sh(f'am force-stop {P}'); app(P,3)
+if not find('Import',True): go('Library')
+if not find('Blue Lantern',True): go('Import',w=2); go('Audio',w=1); go('Blue Lantern.mp3',w=3); wait('Blue Lantern')
+preset(); print([q[0] for q in nodes() if q[0]])
+def st(n): print('==',n,[(q[0],q[1]) for q in nodes() if q[0]]); shot(f'raw/{n}.png')
+tap('tuner',True); tap('detect at playhead',True,wait=3); st('n1'); sh('input keyevent 4'); time.sleep(1)
+swipe(300,1340,640,1340,700,1); st('n2')
+swipe(768,1820,768,1700,1200,1); st('n3')
+t(688,355);t(688,355); tap('tap to keep',wait=2.5); tap('+200c',True,wait=2); st('n4')

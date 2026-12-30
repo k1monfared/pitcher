@@ -1,0 +1,126 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :link:preBuild UP-TO-DATE
+> Task :link:preDebugBuild UP-TO-DATE
+> Task :link:processDebugNavigationResources
+> Task :app:processDebugNavigationResources
+> Task :link:generateDebugResources
+> Task :link:packageDebugResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :link:generateDebugAssets UP-TO-DATE
+> Task :link:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
+> Task :link:mergeDebugAssets
+> Task :link:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:parseDebugLocalResources
+> Task :app:compressDebugAssets
+> Task :link:generateDebugRFile
+> Task :app:generateDebugRFile
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:desugarDebugFileDependencies
+> Task :link:writeDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugDuplicateClasses
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :link:extractDeepLinksDebug
+> Task :link:mapDebugSourceSetPaths
+> Task :link:compileDebugLibraryResources
+> Task :app:mergeDebugJniLibFolders
+> Task :link:mergeDebugJniLibFolders
+> Task :link:mergeDebugNativeLibs NO-SOURCE
+> Task :link:processDebugManifest
+> Task :link:copyDebugJniLibsProjectOnly
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeDebugNativeLibs
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :addon:preBuild UP-TO-DATE
+> Task :addon:preDebugBuild UP-TO-DATE
+> Task :addon:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :addon:generateDebugBuildConfig
+> Task :addon:generateDebugResources
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :addon:packageDebugResources
+> Task :addon:processDebugNavigationResources
+> Task :addon:javaPreCompileDebug
+> Task :addon:generateDebugAssets UP-TO-DATE
+> Task :addon:parseDebugLocalResources
+> Task :addon:mergeDebugAssets
+> Task :addon:compressDebugAssets
+> Task :addon:generateDebugRFile
+> Task :app:processDebugResources
+> Task :addon:generateDebugGlobalSynthetics
+> Task :addon:checkDebugDuplicateClasses
+> Task :addon:desugarDebugFileDependencies
+> Task :addon:checkDebugAarMetadata
+> Task :addon:mapDebugSourceSetPaths
+> Task :addon:compileDebugNavigationResources
+> Task :addon:mergeDebugResources
+> Task :addon:createDebugCompatibleScreenManifests
+> Task :addon:extractDeepLinksDebug
+> Task :addon:processDebugMainManifest
+> Task :addon:processDebugManifest
+> Task :addon:mergeDebugJniLibFolders
+> Task :addon:processDebugManifestForPackage
+> Task :addon:mergeDebugNativeLibs NO-SOURCE
+> Task :addon:stripDebugDebugSymbols NO-SOURCE
+> Task :addon:validateSigningDebug
+> Task :addon:writeDebugAppMetadata
+> Task :addon:writeDebugSigningConfigVersions
+> Task :addon:processDebugResources
+> Task :addon:mergeExtDexDebug
+> Task :app:mergeExtDexDebug
+> Task :link:compileDebugKotlin
+> Task :link:compileDebugJavaWithJavac NO-SOURCE
+> Task :link:compressDebugJavaRes
+> Task :link:bundleLibCompileToJarDebug
+> Task :link:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexDebug
+> Task :addon:mergeLibDexDebug
+> Task :addon:compileDebugKotlin
+> Task :addon:compileDebugJavaWithJavac
+> Task :addon:compressDebugJavaRes
+> Task :addon:mergeDebugJavaResource
+> Task :addon:dexBuilderDebug
+> Task :addon:mergeProjectDexDebug
+> Task :addon:packageDebug
+> Task :addon:createDebugApkListingFileRedirect
+> Task :addon:assembleDebug
+
+> Task :app:compileDebugKotlin
+w: file:///home/k1/patreon-media/build/android/app/src/main/java/com/k1monfared/metronome/AddonLinkCore.kt:32:9 Unused return value of 'invoke'.
+w: file:///home/k1/patreon-media/build/android/app/src/main/java/com/k1monfared/metronome/VibrationHelp.kt:83:82 'static field HAPTIC_FEEDBACK_ENABLED: String' is deprecated. Deprecated in Java.
+w: file:///home/k1/patreon-media/build/android/app/src/main/java/com/k1monfared/metronome/ui/Components.kt:302:84 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Int'.
+w: file:///home/k1/patreon-media/build/android/app/src/main/java/com/k1monfared/metronome/ui/SettingsScreen.kt:123:5 Unused return value of 'runCatching'.
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:compressDebugJavaRes
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+[Incubating] Problems report is available at: file:///home/k1/patreon-media/build/android/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 29s
+92 actionable tasks: 92 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
