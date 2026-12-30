@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build from source: pitcher documentation</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+<header>
+  <a class="name" href="../index.html"><img src="../assets/favicon.svg" alt="">pitcher</a>
+  <a href="../index.html#install">Install</a>
+  <a href="https://github.com/k1monfared/pitcher">Source</a>
+</header>
+<div class="layout">
+<nav aria-label="Documentation">
+  <input type="checkbox" id="menu">
+  <label for="menu">All pages</label>
+  <ul><li><a href="index.html">Getting started</a></li><li><a href="pitch.html">Change the pitch</a></li><li><a href="tuner.html">Find the key</a></li><li><a href="keep.html">Keep pitches</a></li><li><a href="practice.html">Loops, bookmarks and speed</a></li><li><a href="save.html">Save and share</a></li><li><a href="library.html">Library</a></li><li><a href="settings.html">Settings</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="building.html" aria-current="page">Build from source</a></li></ul>
+</nav>
+<main>
+<h1>Build from source</h1>
+<h2>What you need</h2>
+<p>A full JDK 17 or newer (with javac, so set <code>JAVA_HOME</code> if the system Java is only a runtime), and the Android SDK with platform 36 and its build tools.</p>
+<p>Create <code>android/local.properties</code> with <code>sdk.dir=/path/to/Android/Sdk</code>.</p>
+<h2>Test and build</h2>
+<pre>cd android
+./gradlew :core:test
+./gradlew :app:testFdroidDebugUnitTest
+./gradlew :app:assembleFdroidDebug
+./gradlew :app:assembleFdroidRelease</pre>
+<h2>More</h2>
+<p>The <a href="https://github.com/k1monfared/pitcher/blob/main/android/README.md">Android README</a> covers how it works, the build flavours, reproducible builds, signing and screenshots.</p>
+<p class="steps"><a href="privacy.html">Previous: Privacy</a></p>
+</main>
+</div>
+</body>
+</html>

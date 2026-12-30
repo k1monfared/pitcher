@@ -10,6 +10,7 @@ It is free and open source, works completely offline, and has no ads, accounts,
 or tracking.
 
 Website: <https://k1monfared.com/pitcher/>
+Guide to the Android app: <https://k1monfared.com/pitcher/wiki/> (source in `site/wiki-src/`)
 
 <p align="center">
   <img src="site/assets/android/modern-studio.png" width="260" alt="The pitcher studio on Android" />
@@ -108,6 +109,7 @@ crates/pitcher-cli/    the pitcher binary
 server/                axum REST server over pitcher-core (serves web/dist)
 web/                   Svelte 5 + Vite + TS frontend
 site/                  project website (GitHub Pages)
+site/wiki-src/         the Android guide in loglog; `python3 scripts/build_wiki.py` writes site/wiki/
 docs/                  plans and legality notes
 android/core/          pure Kotlin logic, tested on the JVM
 android/app/           the Android app

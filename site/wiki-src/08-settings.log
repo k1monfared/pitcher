@@ -1,0 +1,15 @@
+- Settings
+    - About
+        - Settings opens with the app's version, a link to the source code and where to report a problem.
+    - Playback
+        - Keep screen on stops the screen from turning off while pitcher is open in front of you.
+        - Haptics gives a small buzz when snap lands on a step, and when you double-tap back to the original.
+    - Storage
+        - Shows how much space the imported audio and the background renders of kept pitches take.
+        - Clear background renders is safe: they are made again when needed, and files you saved stay in their folder.
+    - Saves
+        - The default folder for saved files is Music/pitcher. Choose default folder to pick another. A song can still use its own folder from the file sheet.
+    - Guided tour
+        - Replay the tour shows the short tour of the studio again.
+    - Support
+        - At the bottom are links to support pitcher on Ko-fi, GitHub Sponsors and Patreon. Each opens in your browser.
