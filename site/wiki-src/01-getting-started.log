@@ -1,0 +1,20 @@
+- Getting started
+    - What pitcher is
+        - pitcher is a free Android app that moves a song up or down in pitch while the tempo stays exactly the same. Shift by anything from a single cent to a full octave, find the key with the built-in tuner, practice with loops and slower speeds, and save the version you need as a file.
+        - It is made for singers who want a song in their range, players who need to match a recording or an instrument, and anyone learning a piece by ear.
+    - Install it
+        - Get it on [F-Droid](https://f-droid.org/packages/com.k1.pitcher/), or download the APK from the [latest release](https://github.com/k1monfared/pitcher/releases/latest). It needs Android 10 or newer.
+        - F-Droid ships the same signed build as GitHub, so updates move freely between the two.
+    - Open your first song
+        - In the Library, tap Import and pick an audio or video file. You can also share a file into pitcher from another app. Only the audio is kept.
+        - Tap the song to open it in the studio, where everything else happens.
+    - The guided tour
+        - The first time you open a song, a short tour points out each control: shifting the pitch, typing a value, snap, the tuner, moving around the song, making a loop, the play speed and keeping a pitch.
+        - Use Next and Back to move through it, or Skip to close it. To see it again, open Settings and tap Replay the tour.
+        - ![A step of the guided tour](../assets/android/modern-guide.png)
+    - The studio at a glance
+        - At the top: Library, the song's name, and the gear for Settings.
+        - In the middle: the pitch in cents, with the interval spelled out above it, and buttons to step it up and down.
+        - Under the pitch: bookmark, tuner, follow and snap.
+        - Then the waveform with its loop lane, the play controls and the speed, and at the bottom the shelf of pitches you keep.
+        - ![The studio with a song open](../assets/android/modern-studio.png)
