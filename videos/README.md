@@ -13,7 +13,7 @@ captions can change without filming again.
 | `tools/assemble.py` | Joins a few clips into one Patreon video: fades through black between clips, a song underneath that fades in and out and dips by itself while the voice speaks, loudness at -14 LUFS, and one `.vtt` for the whole video. |
 | `posts/<id>.json` | One assembled video: which clips, which song, where in the song to start and how loud. |
 | `PLAN.md` | The list of clips for pitcher, Metronome and ImgEdt. |
-| `samples/` | Built clips checked in for review. |
+| `../site/wiki/clips/` | Built clips (`.mp4`, `.vtt` subtitles, `.json` timings), shown on the guide pages. |
 | `fonts/` | Inter SemiBold for the captions (SIL Open Font License, see `Inter-LICENSE.txt`). |
 
 `sources/` comes from the `video-sources` branch, where `videos/recording/` holds the scripts
@@ -37,7 +37,7 @@ mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
 curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
 curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 cd -   # back to the repo root
-~/.venvs/videos/bin/python videos/tools/compose.py videos/clips/pitcher-tuner.json
+~/.venvs/videos/bin/python videos/tools/compose.py videos/clips/pitcher-tuner.json --out site/wiki/clips
 ```
 
 The clip lands in `videos/out/` (ignored by git). Set `KOKORO_DIR` to keep the model files
@@ -49,7 +49,7 @@ somewhere else. The first build of a line takes a second or two; later builds re
 Put the song somewhere (for example `videos/music/`, which git ignores) and point a post at it:
 
 ```bash
-~/.venvs/videos/bin/python videos/tools/assemble.py videos/posts/pitcher-tuner-demo.json --clips videos/samples
+~/.venvs/videos/bin/python videos/tools/assemble.py videos/posts/pitcher-tuner-demo.json --clips site/wiki/clips
 ```
 
 The music has to be yours to use on Patreon: your own, or a track whose licence allows it.
