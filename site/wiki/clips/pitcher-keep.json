@@ -1,0 +1,59 @@
+{
+  "id": "pitcher-keep",
+  "title": "Keep the pitches you like",
+  "summary": "Keep a pitch with one tap on its dashed pill, switch between kept pitches and the original, and hold a pill to rename or remove it.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 48.995,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 6.422,
+      "text": "Found a pitch you like? Keep it, and you can come back to it with one tap. Let's go up two semitones."
+    },
+    {
+      "from": 7.122,
+      "to": 11.15,
+      "text": "A dashed pill shows up on the shelf for the new pitch. Tap it to keep it."
+    },
+    {
+      "from": 11.85,
+      "to": 14.762,
+      "text": "Now let's make another one, two semitones down."
+    },
+    {
+      "from": 15.65,
+      "to": 17.403,
+      "text": "Tap its pill to keep this one too."
+    },
+    {
+      "from": 18.103,
+      "to": 24.584,
+      "text": "Switching is a single tap. Back to the original, up to plus two hundred, and down to minus two hundred."
+    },
+    {
+      "from": 25.284,
+      "to": 30.306,
+      "text": "Hold a pill for more. You can save it as a file, share it, rename it, or remove it."
+    },
+    {
+      "from": 31.006,
+      "to": 34.142,
+      "text": "Give it a name, like Singer, so you remember what it's for."
+    },
+    {
+      "from": 37.906,
+      "to": 39.242,
+      "text": "Now the pill reads Singer."
+    },
+    {
+      "from": 39.942,
+      "to": 48.544,
+      "text": "To remove a pitch, hold it and tap remove. You're still on that pitch, so its pill turns dashed again, ready to keep if you change your mind."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "pitcher-keep",
+  "app": "pitcher",
+  "title": "Keep the pitches you like",
+  "summary": "Keep a pitch with one tap on its dashed pill, switch between kept pitches and the original, and hold a pill to rename or remove it.",
+  "source": "videos/sources/pitcher-keep/pitcher-keep.mp4",
+  "taps": "videos/sources/pitcher-keep/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "hold_at": 1.6,
+      "say": "Found a pitch you like? Keep it, and you can come back to it with one tap. Let's go up two semitones.",
+      "caption": {
+        "text": "Up a semitone, twice",
+        "near": [
+          688,
+          355
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 3.6,
+      "hold_at": 4.9,
+      "say": "A dashed pill shows up on the shelf for the new pitch. Tap it to keep it.",
+      "caption": {
+        "text": "Tap to keep",
+        "near": [
+          455,
+          2000
+        ]
+      }
+    },
+    {
+      "at": 6.0,
+      "say": "Now let's make another one, two semitones down.",
+      "caption": {
+        "text": "Down two semitones",
+        "near": [
+          680,
+          1034
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 9.8,
+      "hold_at": 10.3,
+      "say": "Tap its pill to keep this one too.",
+      "caption": {
+        "text": "Keep this one too",
+        "near": [
+          161,
+          2000
+        ]
+      }
+    },
+    {
+      "at": 12.0,
+      "hold_at": 12.6,
+      "say": "Switching is a single tap. Back to the original, up to plus two hundred, and down to minus two hundred.",
+      "caption": {
+        "text": "One tap to switch",
+        "near": [
+          434,
+          1970
+        ]
+      }
+    },
+    {
+      "at": 18.4,
+      "say": "Hold a pill for more. You can save it as a file, share it, rename it, or remove it.",
+      "caption": {
+        "text": "Hold for more",
+        "near": [
+          718,
+          1990
+        ]
+      }
+    },
+    {
+      "at": 22.1,
+      "say": "Give it a name, like Singer, so you remember what it's for.",
+      "caption": {
+        "text": "Name it",
+        "near": [
+          728,
+          1700
+        ],
+        "delay": 0.2
+      }
+    },
+    {
+      "at": 29.0,
+      "say": "Now the pill reads Singer.",
+      "caption": {
+        "text": "Singer, +200 cents",
+        "near": [
+          718,
+          1990
+        ]
+      }
+    },
+    {
+      "at": 30.4,
+      "say": "To remove a pitch, hold it and tap remove. You're still on that pitch, so its pill turns dashed again, ready to keep if you change your mind.",
+      "caption": {
+        "text": "Remove",
+        "near": [
+          440,
+          1860
+        ]
+      }
+    }
+  ]
+}
