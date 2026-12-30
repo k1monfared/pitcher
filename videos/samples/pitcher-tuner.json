@@ -1,0 +1,44 @@
+{
+  "id": "pitcher-tuner",
+  "title": "Find the key with the tuner",
+  "summary": "The tuner names the note at the playhead, to the cent. Type the note you want, and one tap moves the whole song by that interval.",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "duration": 34.251,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 5.888,
+      "text": "Not sure what key a song is in? pitcher has a tuner built in. Tap tuner, right under the pitch."
+    },
+    {
+      "from": 6.588,
+      "to": 13.648,
+      "text": "Tap detect at playhead. pitcher listens to that spot, and names the note. Here it's A4, just one cent sharp."
+    },
+    {
+      "from": 14.348,
+      "to": 18.169,
+      "text": "Now type the note you'd like to hear instead. Let's go up to B4."
+    },
+    {
+      "from": 18.869,
+      "to": 24.651,
+      "text": "The tuner works out the distance for you. That's up a major second, or one hundred ninety-nine cents."
+    },
+    {
+      "from": 25.351,
+      "to": 26.668,
+      "text": "Tap apply to slider."
+    },
+    {
+      "from": 27.368,
+      "to": 33.801,
+      "text": "And the whole song moves up by exactly that much, while the tempo stays the same. Tap the new pitch to keep it."
+    }
+  ]
+}

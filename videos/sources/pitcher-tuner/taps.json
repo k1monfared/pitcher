@@ -1,0 +1,8 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.53,"x":346,"y":1161,"what":"tap tuner"},
+{"t":3.75,"x":235,"y":1812,"what":"tap detect at playhead"},
+{"t":7.01,"x":540,"y":1995,"what":"tap target note"},
+{"t":12.03,"x":540,"y":1450,"what":"drag sheet up, start"},
+{"t":12.43,"x":540,"y":900,"what":"drag sheet up, end"},
+{"t":13.2,"x":540,"y":2137,"what":"tap apply to slider"}
+]}

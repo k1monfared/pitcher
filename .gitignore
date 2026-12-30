@@ -20,3 +20,8 @@ android/.kotlin/
 android/captures/
 *.apk
 *.aab
+
+# Feature videos: speech cache and local builds
+videos/.cache/
+videos/out/
+__pycache__/
