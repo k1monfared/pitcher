@@ -10,6 +10,9 @@ captions can change without filming again.
 | `sources/<id>/` | The silent recording (`.mp4`, no captions) and `taps.json`, every tap and drag with its time and position. |
 | `tools/compose.py` | Builds a clip: speaks each line, holds the picture where a line is longer than the action, draws the captions next to the action and a ripple where each tap lands, and mixes the voice in. Writes `<id>.mp4`, `<id>.vtt` (the narration as subtitles) and `<id>.json` (timings). |
 | `tools/narrate.py` | Text to speech with Kokoro-82M, cached by line. |
+| `tools/assemble.py` | Joins a few clips into one Patreon video: fades through black between clips, a song underneath that fades in and out and dips by itself while the voice speaks, loudness at -14 LUFS, and one `.vtt` for the whole video. |
+| `posts/<id>.json` | One assembled video: which clips, which song, where in the song to start and how loud. |
+| `PLAN.md` | The list of clips for pitcher, Metronome and ImgEdt. |
 | `samples/` | Built clips checked in for review. |
 | `fonts/` | Inter SemiBold for the captions (SIL Open Font License, see `Inter-LICENSE.txt`). |
 
@@ -40,3 +43,15 @@ cd -   # back to the repo root
 The clip lands in `videos/out/` (ignored by git). Set `KOKORO_DIR` to keep the model files
 somewhere else. The first build of a line takes a second or two; later builds reuse
 `videos/.cache/tts/`.
+
+## Assemble a Patreon video
+
+Put the song somewhere (for example `videos/music/`, which git ignores) and point a post at it:
+
+```bash
+~/.venvs/videos/bin/python videos/tools/assemble.py videos/posts/pitcher-tuner-demo.json --clips videos/samples
+```
+
+The music has to be yours to use on Patreon: your own, or a track whose licence allows it.
+Tested with a synthetic chord pad: the voice measured about -15 dB and the music about -22 dB
+in a gap between lines, and the whole video came out at -14.1 LUFS.
