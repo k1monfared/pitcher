@@ -1,0 +1,10 @@
+- Privacy
+    - Nothing leaves your phone
+        - pitcher has no network permission, so it cannot send anything anywhere. It has no account, no ads and no tracking.
+        - Your songs, pitches, loops and bookmarks are kept in the app's own storage, and saved files go only to the folder you choose.
+    - What it asks for
+        - Permission to keep playing in the background and to show the playback notification. The notification permission is asked for when playback first starts.
+    - Codecs
+        - Decoding, playback and encoding prefer Android's own open-source codecs, and use a phone maker's closed-source ones only when nothing else exists.
+    - Free software
+        - pitcher is free software under the GPL-3.0. The [source code](https://github.com/k1monfared/pitcher) is on GitHub.

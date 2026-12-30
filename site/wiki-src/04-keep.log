@@ -1,0 +1,10 @@
+- Keep pitches
+    - The shelf
+        - The shelf at the bottom of the studio holds one pill for each pitch: the original, and every pitch you keep.
+        - When you are on a pitch you have not kept, a dashed pill stands for it, in order. Tap it to keep that pitch. It disappears when you reach a kept pitch, which lights up instead.
+    - Switch between pitches
+        - Tap a kept pitch to play the song at it. Tap original to go back.
+        - Each kept pitch is prepared in the background, so saving or sharing it later is quick.
+    - Save, share, rename or remove
+        - Tap the pitch that is already playing to save it as a file. See [Save and share](save.html).
+        - Hold a pitch to rename it, share it, or remove it. Removing a pitch keeps the files you saved from it.
