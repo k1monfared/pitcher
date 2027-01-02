@@ -64,6 +64,21 @@ fun SettingsContent(vm: PitcherViewModel, modifier: Modifier = Modifier) {
             Text("Haptics", style = MaterialTheme.typography.bodyMedium)
             Switch(checked = vm.hapticsEnabled, onCheckedChange = { vm.changeHaptics(it) })
         }
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f).padding(end = 12.dp)) {
+                Text("Snap the pitch", style = MaterialTheme.typography.bodyMedium)
+                Text(
+                    "Slides land on 20-cent steps, with a strong pull to semitones.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Switch(checked = vm.snapEnabled, onCheckedChange = { vm.changeSnap(it) })
+        }
 
         HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
 

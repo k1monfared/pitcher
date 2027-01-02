@@ -30,6 +30,11 @@ import androidx.compose.ui.draw.blur
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -56,12 +61,11 @@ fun StudioScreen(
         EmptyStudio(onOpenLibrary)
         return
     }
-    var snap by remember { mutableStateOf(false) }
     StudioContent(
         title = track.title,
         artist = track.artist,
         cents = vm.faderCents,
-        snap = snap,
+        snap = vm.snapEnabled,
         peaks = vm.peaks,
         positionMs = vm.positionMs,
         durationMs = vm.durationMs,
@@ -76,7 +80,6 @@ fun StudioScreen(
         follow = vm.followPlayhead,
         onFollowChange = { vm.changeFollowPlayhead(it) },
         onCents = { vm.setPitchCents(it) },
-        onSnapToggle = { snap = !snap },
         onSeekMs = { vm.seekTo(it) },
         onCreateLoop = { a, b -> vm.addLoop(a, b) },
         onMoveLoopEdge = { id, isStart, ms -> vm.previewLoopEdge(id, isStart, ms) },
@@ -106,6 +109,7 @@ fun StudioScreen(
         onOpenSettings = onOpenSettings,
         onOpenTuner = onOpenTuner,
         onOpenTimeline = onOpenTimeline,
+        onRenameSong = { title, artist -> vm.renameTrack(track, title, artist) },
         hapticsEnabled = vm.hapticsEnabled,
         forceSpeedHud = forceSpeedHud,
         onboarding = onboarding,
@@ -129,7 +133,6 @@ fun StudioContent(
     tempo: Float,
     variants: List<Variant>,
     onCents: (Int) -> Unit,
-    onSnapToggle: () -> Unit,
     onSeekMs: (Long) -> Unit,
     onCreateLoop: (Long, Long) -> Unit,
     onMoveLoopEdge: (Long, Boolean, Long) -> Unit,
@@ -160,6 +163,7 @@ fun StudioContent(
     onCommitBookmark: (Long) -> Unit = {},
     onOpenTuner: () -> Unit = {},
     onOpenTimeline: () -> Unit = {},
+    onRenameSong: (String, String) -> Unit = { _, _ -> },
     hapticsEnabled: Boolean = true,
     forceSpeedHud: Boolean = false,
     onboarding: OnboardingTargets? = null,
@@ -187,6 +191,9 @@ fun StudioContent(
                 artist = artist,
                 onOpenLibrary = onOpenLibrary,
                 onOpenSettings = onOpenSettings,
+                onOpenTuner = onOpenTuner,
+                onRenameSong = onRenameSong,
+                onboarding = onboarding,
             )
 
             PitchPad(
@@ -203,29 +210,14 @@ fun StudioContent(
 
             Row(
                 modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                horizontalArrangement = Arrangement.End,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Row {
-                    TextButton(onClick = onAddBookmark) { Text("bookmark") }
-                    TextButton(
-                        onClick = onOpenTuner,
-                        modifier = Modifier.onboardingTarget(onboarding, "tuner"),
-                    ) { Text("tuner") }
-                }
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    ToggleChip(
-                        label = "follow",
-                        on = follow,
-                        onClick = { onFollowChange(!follow) },
-                    )
-                    ToggleChip(
-                        label = "snap",
-                        on = snap,
-                        onClick = onSnapToggle,
-                        modifier = Modifier.onboardingTarget(onboarding, "snap"),
-                    )
-                }
+                ToggleChip(
+                    label = "follow",
+                    on = follow,
+                    onClick = { onFollowChange(!follow) },
+                )
             }
 
             WaveformScrubber(
@@ -287,8 +279,9 @@ fun StudioContent(
 
             Row(
                 modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
-                horizontalArrangement = Arrangement.Center,
+                horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
             ) {
+                TextButton(onClick = onAddBookmark) { Text("+ bookmark") }
                 TextButton(
                     onClick = onOpenTimeline,
                     modifier = Modifier.onboardingTarget(onboarding, "timeline"),
@@ -332,19 +325,44 @@ private fun StudioTopBar(
     artist: String?,
     onOpenLibrary: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenTuner: () -> Unit,
+    onRenameSong: (String, String) -> Unit,
+    onboarding: OnboardingTargets? = null,
 ) {
+    var renaming by remember { mutableStateOf(false) }
+    if (renaming) {
+        SongRenameDialog(
+            initialTitle = title,
+            initialArtist = artist,
+            onConfirm = { t, a ->
+                renaming = false
+                onRenameSong(t, a)
+            },
+            onDismiss = { renaming = false },
+        )
+    }
     Box(modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp)) {
         TextButton(
             onClick = onOpenLibrary,
             modifier = Modifier.align(Alignment.CenterStart),
         ) { Text("Library") }
-        GearButton(
-            onClick = onOpenSettings,
+        Row(
             modifier = Modifier.align(Alignment.CenterEnd),
-        )
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            TunerButton(
+                onClick = onOpenTuner,
+                modifier = Modifier.onboardingTarget(onboarding, "tuner"),
+            )
+            GearButton(onClick = onOpenSettings)
+        }
+        // Tapping the title renames the song.
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
-            modifier = Modifier.align(Alignment.Center).padding(horizontal = 96.dp),
+            modifier = Modifier
+                .align(Alignment.Center)
+                .padding(horizontal = 96.dp)
+                .clickable(onClickLabel = "Rename song") { renaming = true },
         ) {
             Text(
                 title,
@@ -390,6 +408,39 @@ private fun GearButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
         }
         drawCircle(color = tint, radius = inner, center = Offset(cx, cy))
         drawCircle(color = Color(0xFF08080B), radius = inner * 0.42f, center = Offset(cx, cy))
+    }
+}
+
+/** A tuning fork, tinted like the gear beside it. */
+@Composable
+private fun TunerButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val tint = MaterialTheme.colorScheme.primary
+    androidx.compose.foundation.Canvas(
+        modifier = modifier
+            .clickable(onClickLabel = "Tuner", onClick = onClick)
+            .semantics { contentDescription = "Tuner" }
+            .padding(10.dp)
+            .size(22.dp),
+    ) {
+        val w = size.width
+        val h = size.height
+        val stroke = 2.2.dp.toPx()
+        val left = w * 0.30f
+        val right = w * 0.70f
+        val fork = Path().apply {
+            moveTo(left, h * 0.04f)
+            lineTo(left, h * 0.42f)
+            cubicTo(left, h * 0.66f, right, h * 0.66f, right, h * 0.42f)
+            lineTo(right, h * 0.04f)
+        }
+        drawPath(fork, tint, style = Stroke(width = stroke, cap = StrokeCap.Round))
+        drawLine(
+            color = tint,
+            start = Offset(w / 2f, h * 0.60f),
+            end = Offset(w / 2f, h * 0.96f),
+            strokeWidth = stroke * 1.3f,
+            cap = StrokeCap.Round,
+        )
     }
 }
 

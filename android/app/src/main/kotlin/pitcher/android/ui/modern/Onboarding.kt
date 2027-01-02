@@ -81,14 +81,9 @@ val MAIN_TOUR: List<OnboardingStep> = listOf(
         "Double-tap to reset. Tap the number to type an exact value.",
     ),
     OnboardingStep(
-        "snap",
-        "Snap",
-        "Turn snap on to land on a grid.",
-    ),
-    OnboardingStep(
         "tuner",
         "Find the key",
-        "Detect the note at the playhead or a bookmark, or type one, pick the note you " +
+        "Tap the tuning fork. Detect the note at the playhead or a bookmark, or type one, pick the note you " +
             "want, and apply the interval to the pitch in one tap.",
     ),
     OnboardingStep(

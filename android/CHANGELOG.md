@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- Save pitched file is now in each song's More menu in Library. It opens the
+  same save sheet as the shelf, which still works as before. A song at the
+  original moves to its most recently kept pitch first.
+- Rename a song and its artist by tapping its title in Library or at the top of
+  the studio, or from the song's More menu.
+- Snap left the studio and is now Snap the pitch in Settings, off by default.
+- The tuner is a tuning fork at the top, beside Settings, and + bookmark sits
+  at the bottom beside loops & bookmarks.
+- The repeat button now shows a tinted pill and a dot while a repeat is on, so
+  it reads as on even when the pitch is at the original.
+
 ## 2.6.6
 
 - Share or save a whole song as one `.pitcher` file from the song's More menu

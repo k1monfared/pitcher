@@ -199,6 +199,26 @@ class ScreenshotTest {
 
     @Test
     @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun modernStudioRepeatOffAtOriginal() {
+        compose.setContent {
+            ModernTheme { StudioSample(cents = 0, loopMode = LoopMode.NONE) }
+        }
+        settle()
+        compose.onRoot().captureRoboImage("build/screenshots/18-modern-studio-repeat-off.png")
+    }
+
+    @Test
+    @Config(qualifiers = "w411dp-h891dp-xxhdpi")
+    fun modernStudioRepeatOnAtOriginal() {
+        compose.setContent {
+            ModernTheme { StudioSample(cents = 0, loopMode = LoopMode.ALL) }
+        }
+        settle()
+        compose.onRoot().captureRoboImage("build/screenshots/19-modern-studio-repeat-on.png")
+    }
+
+    @Test
+    @Config(qualifiers = "w411dp-h891dp-xxhdpi")
     fun launcherIcon() {
         compose.setContent {
             AndroidView(
@@ -244,7 +264,11 @@ class ScreenshotTest {
     }
 
     @Composable
-    private fun StudioSample(onboarding: OnboardingTargets? = null, cents: Int = -600) {
+    private fun StudioSample(
+        onboarding: OnboardingTargets? = null,
+        cents: Int = -600,
+        loopMode: LoopMode = LoopMode.ALL,
+    ) {
         StudioContent(
             title = "Nava Sol Darya",
             artist = "Tasnife Yad Bad",
@@ -255,13 +279,12 @@ class ScreenshotTest {
             durationMs = 210_000,
             loops = loops,
             selectedLoopId = 1,
-            loopMode = LoopMode.ALL,
+            loopMode = loopMode,
             bookmarks = bookmarks,
             playing = true,
             tempo = 1f,
             variants = variants,
             onCents = {},
-            onSnapToggle = {},
             onSeekMs = {},
             onCreateLoop = { _, _ -> },
             onMoveLoopEdge = { _, _, _ -> },
