@@ -1,0 +1,100 @@
+{
+  "id": "pitcher-shift",
+  "app": "pitcher",
+  "title": "Shift the pitch",
+  "summary": "Slide or flick anywhere to change the key while the song plays, use the buttons for steps of 100, 10 or 1 cents, or type an exact value.",
+  "source": "videos/sources/pitcher-shift/pitcher-shift.mp4",
+  "taps": "videos/sources/pitcher-shift/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "pitcher changes the key of a song without changing its speed. Start it playing.",
+      "caption": {
+        "text": "Play",
+        "near": [
+          344,
+          1811
+        ],
+        "place": "above"
+      },
+      "hold_at": 1.5
+    },
+    {
+      "at": 3.2,
+      "say": "Slide up anywhere on the screen to raise the pitch, and down to lower it.",
+      "caption": {
+        "text": "Slide up or down",
+        "near": [
+          540,
+          690
+        ],
+        "place": "below",
+        "delay": 0.2
+      }
+    },
+    {
+      "at": 10.3,
+      "say": "Flick it, and the number keeps going for a moment after your finger lifts.",
+      "caption": {
+        "text": "Flick",
+        "near": [
+          540,
+          690
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 14.5,
+      "say": "The buttons take exact steps. A hundred cents is one semitone, and ten and one are finer.",
+      "caption": {
+        "text": "100, 10 or 1 cents",
+        "near": [
+          540,
+          1034
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 19.8,
+      "say": "For an exact value, tap the number and type it, anything from minus twelve hundred to twelve hundred. Here, minus one fifty.",
+      "caption": {
+        "text": "Type an exact pitch",
+        "near": [
+          820,
+          840
+        ],
+        "place": "above",
+        "delay": 2.5
+      },
+      "hold_at": 27.7
+    },
+    {
+      "at": 27.8,
+      "say": "And the song plays at exactly minus one fifty, down one and a half semitones.",
+      "caption": {
+        "text": "-150 cents",
+        "near": [
+          540,
+          690
+        ],
+        "place": "below",
+        "delay": 0.3
+      }
+    },
+    {
+      "at": 29.8,
+      "say": "Double tap the number to go back to the original.",
+      "caption": {
+        "text": "Double tap to reset",
+        "near": [
+          540,
+          690
+        ],
+        "place": "below",
+        "delay": 0.4
+      }
+    }
+  ]
+}

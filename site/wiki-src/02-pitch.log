@@ -1,0 +1,19 @@
+- Change the pitch
+    - Slide to shift
+        - ![Shifting the pitch, narrated: slide, flick, step buttons and an exact value](clips/pitcher-shift.mp4)
+        - Slide up or down anywhere on the big number to move the pitch, while the song plays. Slow movements are fine and fast ones are coarse.
+        - A flick keeps going on its own until you touch the screen again.
+        - The pitch goes from 1200 cents down to 1200 cents up, a full octave either way. The tempo never changes.
+        - ![Moving the pitch up](../assets/android/new-pitch.png)
+    - Step buttons
+        - The buttons above the number add 1, 10 or 100 cents, and the buttons below take them away. 100 cents is one semitone.
+    - Type an exact value
+        - Tap the number and type any value from -1200 to 1200.
+    - Back to the original
+        - Double-tap the number, or tap original in the shelf at the bottom.
+    - Snap
+        - ![Snap, narrated: 20 cent steps that settle on whole semitones](clips/pitcher-snap.mp4)
+        - Turn on snap, under the number, to land on 20-cent steps with a strong pull to whole semitones. It lights blue when it is on.
+        - The step buttons and typed values ignore snap, so you can still reach any value.
+    - The interval
+        - Above the number, pitcher spells out the interval as you go, for example "up a minor third" or "down a perfect fifth". Between semitones it says how many semitones, to two decimals.

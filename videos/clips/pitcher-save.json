@@ -1,0 +1,106 @@
+{
+  "id": "pitcher-save",
+  "app": "pitcher",
+  "title": "Save as a file",
+  "summary": "Save a kept pitch as an audio file: pick its name, format and folder, keep the practice speed or only the loops, then share it.",
+  "source": "videos/sources/pitcher-save/pitcher-save.mp4",
+  "taps": "videos/sources/pitcher-save/taps.json",
+  "cuts": [
+    [
+      0.4,
+      2.9
+    ],
+    [
+      29.5,
+      32.8
+    ]
+  ],
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "To use a pitch outside pitcher, save it as a file. Tap the pitch that's playing.",
+      "caption": {
+        "text": "Tap the kept pitch",
+        "near": [
+          425,
+          2016
+        ],
+        "place": "above"
+      },
+      "hold_at": 3.5
+    },
+    {
+      "at": 5.8,
+      "say": "Give the file a name.",
+      "caption": {
+        "text": "File name",
+        "near": [
+          413,
+          1841
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 15.2,
+      "say": "Roll the knob to pick the format: wav, mp3, m4a or opus.",
+      "caption": {
+        "text": "Format",
+        "near": [
+          975,
+          1841
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 18.1,
+      "say": "Further down, choose whether the file keeps your practice speed, and whether it holds only the enabled loops.",
+      "caption": {
+        "text": "Speed and loops",
+        "near": [
+          330,
+          1795
+        ],
+        "place": "above",
+        "delay": 1.2
+      }
+    },
+    {
+      "at": 26.5,
+      "say": "Change picks another folder, with the phone's folder picker.",
+      "caption": {
+        "text": "Change folder",
+        "near": [
+          935,
+          1074
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 35.2,
+      "say": "Save file writes it, and the button reads saved.",
+      "caption": {
+        "text": "Save file",
+        "near": [
+          288,
+          2127
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 39.8,
+      "say": "Share hands the file to another app.",
+      "caption": {
+        "text": "Share",
+        "near": [
+          791,
+          2127
+        ],
+        "place": "above"
+      }
+    }
+  ]
+}

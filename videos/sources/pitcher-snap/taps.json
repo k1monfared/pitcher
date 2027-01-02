@@ -1,0 +1,15 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.69,"x":344,"y":1811,"what":"tap play"},
+{"t":3.44,"x":800,"y":900,"what":"slide up with snap off, start"},
+{"t":4.55,"x":800,"y":760,"what":"slide up with snap off, end"},
+{"t":6.72,"x":971,"y":1161,"what":"tap snap on"},
+{"t":8.48,"x":880,"y":960,"what":"slide up with snap on, start"},
+{"t":9.14,"x":880,"y":400,"what":"slide up with snap on, end"},
+{"t":11.43,"x":880,"y":960,"what":"slide up again, start"},
+{"t":12.14,"x":880,"y":400,"what":"slide up again, end"},
+{"t":14.39,"x":880,"y":520,"what":"slide down with snap on, start"},
+{"t":14.95,"x":880,"y":1000,"what":"slide down with snap on, end"},
+{"t":17.23,"x":971,"y":1161,"what":"tap snap off"},
+{"t":19.01,"x":800,"y":900,"what":"slide up with snap off again, start"},
+{"t":20.11,"x":800,"y":820,"what":"slide up with snap off again, end"}
+]}

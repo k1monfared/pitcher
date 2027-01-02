@@ -1,0 +1,7 @@
+{
+  "id": "pitcher-spring-demo",
+  "clips": ["pitcher-keep"],
+  "music": "videos/music/holiznacc0-spring-at-last.mp3",
+  "music_start": 0,
+  "music_level": -20
+}

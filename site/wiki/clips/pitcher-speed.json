@@ -1,0 +1,44 @@
+{
+  "id": "pitcher-speed",
+  "title": "Play slower or faster",
+  "summary": "Hold speed and slide to change the tempo from 0.5x to 2x without changing the pitch, and slow a loop down to practice it.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 40.471,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 4.184,
+      "text": "Speed changes the tempo without touching the pitch. Start the song."
+    },
+    {
+      "from": 4.884,
+      "to": 10.835,
+      "text": "Hold speed and slide down to slow it, here to half speed. The pitch stays at plus two hundred."
+    },
+    {
+      "from": 11.535,
+      "to": 14.272,
+      "text": "Slide up to play faster, up to two times."
+    },
+    {
+      "from": 17.735,
+      "to": 19.963,
+      "text": "A tap on speed takes it back to normal."
+    },
+    {
+      "from": 21.335,
+      "to": 27.321,
+      "text": "Slowing a loop down is a good way to practice. Make a loop, turn on repeat, and go to its start."
+    },
+    {
+      "from": 28.021,
+      "to": 33.589,
+      "text": "Set the speed to point seven, and the loop plays slowly, over and over, still in the new key."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pitcher-loops",
+  "title": "Loops",
+  "summary": "Drag above the wave to mark the parts you want to practice, drag an edge to adjust one, and repeat all of them in turn or just one.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 41.515,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 6.244,
+      "text": "Loops repeat the part of a song you want to practice. Drag along the lane above the wave to mark one."
+    },
+    {
+      "from": 6.944,
+      "to": 9.299,
+      "text": "Drag an edge to make it longer or shorter."
+    },
+    {
+      "from": 9.999,
+      "to": 13.022,
+      "text": "You can have as many as you like. Here's a second one."
+    },
+    {
+      "from": 13.722,
+      "to": 16.774,
+      "text": "Tap a loop to select it. It gets a white outline."
+    },
+    {
+      "from": 17.474,
+      "to": 21.932,
+      "text": "The repeat button sets how loops play. Set it to all loops, and start the song."
+    },
+    {
+      "from": 22.632,
+      "to": 26.496,
+      "text": "The two loops play in turn, one, then the other, and round again."
+    },
+    {
+      "from": 29.532,
+      "to": 35.366,
+      "text": "Tap repeat again for one loop, which plays over and over. A third tap turns repeat off."
+    }
+  ]
+}

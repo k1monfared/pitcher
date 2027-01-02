@@ -1,0 +1,102 @@
+{
+  "id": "pitcher-loops",
+  "app": "pitcher",
+  "title": "Loops",
+  "summary": "Drag above the wave to mark the parts you want to practice, drag an edge to adjust one, and repeat all of them in turn or just one.",
+  "source": "videos/sources/pitcher-loops/pitcher-loops.mp4",
+  "taps": "videos/sources/pitcher-loops/taps.json",
+  "cuts": [
+    [
+      19.5,
+      24.5
+    ]
+  ],
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "Loops repeat the part of a song you want to practice. Drag along the lane above the wave to mark one.",
+      "caption": {
+        "text": "Drag above the wave",
+        "near": [
+          300,
+          1282
+        ],
+        "place": "above"
+      },
+      "hold_at": 1.5
+    },
+    {
+      "at": 4.3,
+      "say": "Drag an edge to make it longer or shorter.",
+      "caption": {
+        "text": "Drag an edge",
+        "near": [
+          350,
+          1282
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 6.9,
+      "say": "You can have as many as you like. Here's a second one.",
+      "caption": {
+        "text": "A second loop",
+        "near": [
+          645,
+          1282
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 9.7,
+      "say": "Tap a loop to select it. It gets a white outline.",
+      "caption": {
+        "text": "Tap to select",
+        "near": [
+          305,
+          1282
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 11.4,
+      "say": "The repeat button sets how loops play. Set it to all loops, and start the song.",
+      "caption": {
+        "text": "Repeat: all loops",
+        "near": [
+          964,
+          1811
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 15.0,
+      "say": "The two loops play in turn, one, then the other, and round again.",
+      "caption": {
+        "text": "Each loop in turn",
+        "near": [
+          540,
+          1282
+        ],
+        "place": "above",
+        "delay": 1.0
+      }
+    },
+    {
+      "at": 26.9,
+      "say": "Tap repeat again for one loop, which plays over and over. A third tap turns repeat off.",
+      "caption": {
+        "text": "Repeat: one loop",
+        "near": [
+          964,
+          1811
+        ],
+        "place": "above"
+      }
+    }
+  ]
+}

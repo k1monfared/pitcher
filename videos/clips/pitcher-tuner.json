@@ -1,0 +1,82 @@
+{
+  "id": "pitcher-tuner",
+  "app": "pitcher",
+  "title": "Find the key with the tuner",
+  "summary": "The tuner names the note at the playhead, to the cent. Type the note you want, and one tap moves the whole song by that interval.",
+  "source": "videos/sources/pitcher-tuner/pitcher-tuner.mp4",
+  "taps": "videos/sources/pitcher-tuner/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "Not sure what key a song is in? pitcher has a tuner built in. Tap tuner, right under the pitch.",
+      "caption": {
+        "text": "Tuner",
+        "near": [
+          346,
+          1150
+        ]
+      },
+      "hold_at": 1.4
+    },
+    {
+      "at": 3.4,
+      "say": "Tap detect at playhead. pitcher listens to that spot, and names the note. Here it's A4, just one cent sharp.",
+      "caption": {
+        "text": "A4, plus 1 cent",
+        "near": [
+          300,
+          1660
+        ],
+        "delay": 1.6
+      }
+    },
+    {
+      "at": 6.8,
+      "say": "Now type the note you'd like to hear instead. Let's go up to B4.",
+      "caption": {
+        "text": "Type the note you want",
+        "near": [
+          540,
+          1480
+        ],
+        "delay": 0.6
+      }
+    },
+    {
+      "at": 9.9,
+      "say": "The tuner works out the distance for you. That's up a major second, or one hundred ninety-nine cents.",
+      "caption": {
+        "text": "Up a major second",
+        "near": [
+          540,
+          2250
+        ]
+      }
+    },
+    {
+      "at": 11.9,
+      "say": "Tap apply to slider.",
+      "caption": {
+        "text": "Apply to slider",
+        "near": [
+          540,
+          2120
+        ]
+      },
+      "hold_at": 12.6
+    },
+    {
+      "at": 13.4,
+      "say": "And the whole song moves up by exactly that much, while the tempo stays the same. Tap the new pitch to keep it.",
+      "caption": {
+        "text": "+199 cents, same tempo",
+        "near": [
+          540,
+          760
+        ],
+        "place": "below",
+        "delay": 0.3
+      }
+    }
+  ]
+}

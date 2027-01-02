@@ -1,0 +1,111 @@
+{
+  "id": "pitcher-keep",
+  "app": "pitcher",
+  "title": "Keep the pitches you like",
+  "summary": "Tap the dashed pill to keep a pitch. Kept pitches switch with one tap, and their menu renames or removes them.",
+  "source": "videos/sources/pitcher-keep/pitcher-keep.mp4",
+  "taps": "videos/sources/pitcher-keep/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "When you find a pitch you like, keep it. Here, up two semitones.",
+      "caption": {
+        "text": "Up a semitone, twice",
+        "near": [
+          688,
+          355
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 4.9,
+      "say": "Tap the dashed pill to keep it. It turns solid.",
+      "caption": {
+        "text": "Tap to keep",
+        "near": [
+          455,
+          2043
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 6.6,
+      "say": "Go down to minus two hundred, and keep that one too.",
+      "caption": {
+        "text": "Keep -200",
+        "near": [
+          161,
+          2043
+        ],
+        "place": "above",
+        "delay": 3.6
+      }
+    },
+    {
+      "at": 12.0,
+      "say": "Now one tap switches between them and the original.",
+      "caption": {
+        "text": "One tap each",
+        "near": [
+          434,
+          2016
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 18.3,
+      "say": "Hold a pill for its menu, and choose rename.",
+      "caption": {
+        "text": "Hold for the menu",
+        "near": [
+          718,
+          2016
+        ],
+        "place": "above"
+      },
+      "hold_at": 21.5
+    },
+    {
+      "at": 23.5,
+      "say": "Type a name, like singer, and save.",
+      "caption": {
+        "text": "Name it",
+        "near": [
+          820,
+          780
+        ],
+        "place": "above",
+        "delay": 0.5
+      },
+      "hold_at": 27.6
+    },
+    {
+      "at": 27.8,
+      "say": "The pill now shows its name, singer, plus two hundred.",
+      "caption": {
+        "text": "Singer, +200c",
+        "near": [
+          900,
+          2016
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 29.8,
+      "say": "And remove takes away a pitch you don't need any more.",
+      "caption": {
+        "text": "Remove",
+        "near": [
+          560,
+          1843
+        ],
+        "place": "above",
+        "delay": 2.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+- Library
+    - Your songs
+        - ![The library, narrated: import, open, share or save a song package, and delete](clips/pitcher-library.mp4)
+        - The Library lists every song you imported, with how many pitches each has. Each song keeps its pitches, loops and bookmarks, so you pick up where you left off.
+        - Tap a song to open it. Back from the Library returns you to the song you had open.
+        - ![The library](../assets/android/modern-library.png)
+    - Import
+        - Tap Import to add an audio or video file, or a `.pitcher` song package someone sent you. You can also share a file into pitcher from another app.
+    - Delete a song
+        - Tap More on a song, then Delete. pitcher asks first, because the song's pitches, loops and bookmarks go with it. Files you saved stay in their folder.
+    - Playing in the background
+        - The song keeps playing when you leave the app or turn the screen off, with the playback controls in the notification.
+        - It pauses for calls and other audio apps, and stops when headphones are unplugged.

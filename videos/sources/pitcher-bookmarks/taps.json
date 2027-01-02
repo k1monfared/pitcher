@@ -1,0 +1,13 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.73,"x":156,"y":1161,"what":"tap bookmark"},
+{"t":3.46,"x":330,"y":1366,"what":"hold the pin"},
+{"t":6.61,"x":745,"y":1322,"what":"tap rename"},
+{"t":8.78,"x":283,"y":1179,"what":"tap the name field"},
+{"t":12.05,"x":821,"y":992,"what":"tap Save"},
+{"t":13.91,"x":860,"y":1540,"what":"tap the wave"},
+{"t":15.66,"x":330,"y":1366,"what":"tap the pin"},
+{"t":17.4,"x":330,"y":1366,"what":"hold and drag the pin, start"},
+{"t":18.87,"x":440,"y":1366,"what":"hold and drag the pin, end"},
+{"t":20.57,"x":540,"y":2190,"what":"tap loops & bookmarks"},
+{"t":22.85,"x":794,"y":1719,"what":"tap the loop switch"}
+]}

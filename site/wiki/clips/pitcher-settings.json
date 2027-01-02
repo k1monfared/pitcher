@@ -1,0 +1,39 @@
+{
+  "id": "pitcher-settings",
+  "title": "Settings",
+  "summary": "Keep the screen on, turn the small vibrations off, pick the folder for saved files, and replay the guided tour.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 24.688,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 1.801,
+      "text": "The gear opens the settings."
+    },
+    {
+      "from": 4.15,
+      "to": 7.871,
+      "text": "Keep screen on stops the phone from sleeping while you practice."
+    },
+    {
+      "from": 8.571,
+      "to": 12.638,
+      "text": "Haptics are the small vibrations you feel on a tap. Turn them off here."
+    },
+    {
+      "from": 13.338,
+      "to": 15.894,
+      "text": "Saves sets the folder where saved files go."
+    },
+    {
+      "from": 21.638,
+      "to": 24.238,
+      "text": "And replay the tour walks you through pitcher again."
+    }
+  ]
+}

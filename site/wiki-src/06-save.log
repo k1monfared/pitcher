@@ -1,0 +1,16 @@
+- Save and share
+    - Save a pitch as a file
+        - ![Save as a file, narrated: name, format, folder, speed and loops, then share](clips/pitcher-save.mp4)
+        - Tap a kept pitch to play it, then tap it again to open the file sheet.
+        - Choose the file name, the format (WAV, MP3, M4A or Opus) and the folder. The default folder is Music/pitcher, and you can change it in Settings.
+        - Tick "At the current speed" to save at your practice speed, or "Only the enabled loops" to save just the loops that are on.
+        - Save file becomes Saved once that exact file exists. Change the name, format, loops or speed and you can save again.
+    - Share a file
+        - Tap Share in the file sheet. If you have already saved that exact file, pitcher shares it instead of making it again.
+    - Sounds like the preview
+        - Saved files use Sonic, the same engine as playback, so a file sounds exactly like what you heard.
+        - Each pitch saves on its own, so a long save never blocks another.
+    - Share a whole song
+        - In the Library, tap More on a song and choose Share song package or Save song package. You get one `.pitcher` file holding the original audio and every pitch, loop and bookmark, with their names.
+        - Opening it in pitcher, by tapping it, sharing it in or using Import, adds it as a new song and leaves the rest of the library alone. It also works as a backup of one song.
+        - Rendered files and your save folder are not included, so the package is about the size of the song.

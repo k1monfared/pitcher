@@ -1,0 +1,15 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.68,"x":250,"y":1282,"what":"drag above the wave, start"},
+{"t":2.44,"x":340,"y":1282,"what":"drag above the wave, end"},
+{"t":4.47,"x":340,"y":1282,"what":"drag the edge of the loop, start"},
+{"t":5.07,"x":365,"y":1282,"what":"drag the edge of the loop, end"},
+{"t":7.1,"x":600,"y":1282,"what":"drag above the wave again, start"},
+{"t":7.85,"x":690,"y":1282,"what":"drag above the wave again, end"},
+{"t":9.91,"x":305,"y":1282,"what":"tap the first loop"},
+{"t":11.62,"x":964,"y":1811,"what":"tap the repeat button"},
+{"t":13.34,"x":252,"y":1540,"what":"tap the wave"},
+{"t":15.07,"x":344,"y":1811,"what":"tap play"},
+{"t":27.1,"x":964,"y":1811,"what":"tap the repeat button again"},
+{"t":35.15,"x":344,"y":1811,"what":"tap pause"},
+{"t":36.95,"x":964,"y":1811,"what":"tap the repeat button a third time"}
+]}

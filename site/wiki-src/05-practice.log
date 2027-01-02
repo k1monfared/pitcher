@@ -1,0 +1,23 @@
+- Loops, bookmarks and speed
+    - Move around the song
+        - Tap the waveform to jump to a spot. Pinch to zoom in. Zoomed out, a drag scrubs; zoomed in, a drag pans.
+        - Long-press and drag for a precise scrub. Playback moves when you lift your finger.
+        - With follow on, a zoomed view scrolls with the playhead. The time of the playhead is shown beside it.
+        - The -5s and +5s buttons jump back and forward five seconds.
+    - Make a loop
+        - ![Loops, narrated: mark, adjust, and repeat all or one](clips/pitcher-loops.mp4)
+        - Drag across the lane above the waveform to make a loop. It works at any zoom.
+        - Drag a loop's edge to adjust it. Tap a loop to select it, which outlines it. Hold a loop to rename or delete it. Loop names show inside their bars.
+    - Repeat
+        - The repeat button cycles through off, all loops in turn, and only the selected loop.
+        - A loop that ends at the end of the song keeps repeating.
+    - Bookmarks
+        - ![Bookmarks, narrated: mark, name, jump back and move](clips/pitcher-bookmarks.mp4)
+        - Tap bookmark to put a pin at the playhead. Tap a pin to jump to it, hold and drag it to move it, and hold it to rename it. Named bookmarks show on the waveform.
+        - The tuner can read the note at a bookmark.
+    - Loops and bookmarks in one list
+        - Tap loops & bookmarks to see them all. Turn loops on and off, rename them and delete them there. Loops that are off are skipped when you save only the loops.
+    - Play speed
+        - ![Play speed, narrated: slower or faster at the same pitch, and a slow loop](clips/pitcher-speed.mp4)
+        - Hold speed and slide to choose from 0.5x to 2x. Tap it to go back to 1x. The pitch does not change.
+        - Slow a hard passage down, loop it, and bring the speed back up as you get it.

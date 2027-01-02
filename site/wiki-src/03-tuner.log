@@ -1,0 +1,14 @@
+- Find the key
+    - Watch it
+        - ![The tuner, narrated: find the note, pick a target, apply the interval](clips/pitcher-tuner.mp4)
+    - Open the tuner
+        - Tap tuner, under the pitch, or hold the big number. The tuner compares two notes, a source and a target, and tells you the interval between them.
+    - The source note
+        - Stop the playhead on a clear, held note and tap detect at playhead. pitcher names the note to the cent, for example A4+1, which is A4 and 1 cent sharp.
+        - You can also read the note at a bookmark with from bookmark, or type a note such as `c#4` or `a4+37`.
+        - The tuner listens for a single note, so it works best on a sung or played melody note rather than a full chord.
+    - The target note
+        - Type the note you want to hear instead, or detect it the same way. The tuner shows the interval between the two, for example "Interval: 199.0 cents, up a major second".
+    - Apply it
+        - Tap Apply to slider. The whole song moves by that interval, and the tempo stays the same.
+        - To keep that pitch, tap its dashed pill in the shelf. See [Keep pitches](keep.html).

@@ -1,0 +1,19 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.8,"x":688,"y":355,"what":"tap +100"},
+{"t":2.81,"x":688,"y":355,"what":"tap +100 again"},
+{"t":5.07,"x":455,"y":2043,"what":"tap the dashed pill"},
+{"t":6.77,"x":680,"y":1034,"what":"tap -100"},
+{"t":7.28,"x":680,"y":1034,"what":"tap -100 again"},
+{"t":7.82,"x":680,"y":1034,"what":"tap -100 again"},
+{"t":8.34,"x":680,"y":1034,"what":"tap -100 again"},
+{"t":10.49,"x":161,"y":2043,"what":"tap the dashed pill"},
+{"t":12.21,"x":434,"y":1995,"what":"tap original"},
+{"t":14.34,"x":718,"y":2016,"what":"tap +200c"},
+{"t":16.44,"x":125,"y":2016,"what":"tap -200c"},
+{"t":18.54,"x":718,"y":2016,"what":"hold +200c"},
+{"t":21.66,"x":728,"y":1717,"what":"tap rename"},
+{"t":23.74,"x":283,"y":1179,"what":"tap the name field"},
+{"t":27.77,"x":821,"y":992,"what":"tap Save"},
+{"t":29.97,"x":128,"y":2016,"what":"hold -200c"},
+{"t":33.06,"x":140,"y":1843,"what":"tap remove"}
+]}

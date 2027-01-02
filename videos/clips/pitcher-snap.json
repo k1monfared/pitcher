@@ -1,0 +1,77 @@
+{
+  "id": "pitcher-snap",
+  "app": "pitcher",
+  "title": "Snap to semitones",
+  "summary": "With snap on, the pitch moves in 20 cent steps and settles on whole semitones, and the interval is named above the number.",
+  "source": "videos/sources/pitcher-snap/pitcher-snap.mp4",
+  "taps": "videos/sources/pitcher-snap/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "Snap helps you land on whole semitones. Start the song.",
+      "caption": {
+        "text": "Play",
+        "near": [
+          344,
+          1811
+        ],
+        "place": "above"
+      },
+      "hold_at": 1.5
+    },
+    {
+      "at": 3.2,
+      "say": "With snap off, the pitch moves one cent at a time.",
+      "caption": {
+        "text": "One cent at a time",
+        "near": [
+          540,
+          690
+        ],
+        "place": "below",
+        "delay": 0.5
+      }
+    },
+    {
+      "at": 6.5,
+      "say": "Turn snap on.",
+      "caption": {
+        "text": "Snap",
+        "near": [
+          971,
+          1161
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 8.3,
+      "say": "Now the number moves in twenty cent steps and catches on each semitone. The interval is named right above it.",
+      "caption": {
+        "text": "Catches on semitones",
+        "near": [
+          540,
+          530
+        ],
+        "place": "above",
+        "delay": 1.0
+      }
+    },
+    {
+      "at": 14.2,
+      "say": "The same going down."
+    },
+    {
+      "at": 17.0,
+      "say": "Turn snap off, and the pitch moves freely again.",
+      "caption": {
+        "text": "Snap off",
+        "near": [
+          971,
+          1161
+        ],
+        "place": "above"
+      }
+    }
+  ]
+}
