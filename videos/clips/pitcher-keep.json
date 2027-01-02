@@ -2,14 +2,13 @@
   "id": "pitcher-keep",
   "app": "pitcher",
   "title": "Keep the pitches you like",
-  "summary": "Keep a pitch with one tap on its dashed pill, switch between kept pitches and the original, and hold a pill to rename or remove it.",
+  "summary": "Tap the dashed pill to keep a pitch. Kept pitches switch with one tap, and their menu renames or removes them.",
   "source": "videos/sources/pitcher-keep/pitcher-keep.mp4",
   "taps": "videos/sources/pitcher-keep/taps.json",
   "beats": [
     {
       "at": 0.0,
-      "hold_at": 1.6,
-      "say": "Found a pitch you like? Keep it, and you can come back to it with one tap. Let's go up two semitones.",
+      "say": "When you find a pitch you like, keep it. Here, up two semitones.",
       "caption": {
         "text": "Up a semitone, twice",
         "near": [
@@ -20,96 +19,92 @@
       }
     },
     {
-      "at": 3.6,
-      "hold_at": 4.9,
-      "say": "A dashed pill shows up on the shelf for the new pitch. Tap it to keep it.",
+      "at": 4.9,
+      "say": "Tap the dashed pill to keep it. It turns solid.",
       "caption": {
         "text": "Tap to keep",
         "near": [
           455,
-          2000
-        ]
-      }
-    },
-    {
-      "at": 6.0,
-      "say": "Now let's make another one, two semitones down.",
-      "caption": {
-        "text": "Down two semitones",
-        "near": [
-          680,
-          1034
+          2043
         ],
-        "place": "below"
+        "place": "above"
       }
     },
     {
-      "at": 9.8,
-      "hold_at": 10.3,
-      "say": "Tap its pill to keep this one too.",
+      "at": 6.6,
+      "say": "Go down to minus two hundred, and keep that one too.",
       "caption": {
-        "text": "Keep this one too",
+        "text": "Keep -200",
         "near": [
           161,
-          2000
-        ]
+          2043
+        ],
+        "place": "above",
+        "delay": 3.6
       }
     },
     {
       "at": 12.0,
-      "hold_at": 12.6,
-      "say": "Switching is a single tap. Back to the original, up to plus two hundred, and down to minus two hundred.",
+      "say": "Now one tap switches between them and the original.",
       "caption": {
-        "text": "One tap to switch",
+        "text": "One tap each",
         "near": [
           434,
-          1970
-        ]
+          2016
+        ],
+        "place": "above"
       }
     },
     {
-      "at": 18.4,
-      "say": "Hold a pill for more. You can save it as a file, share it, rename it, or remove it.",
+      "at": 18.3,
+      "say": "Hold a pill for its menu, and choose rename.",
       "caption": {
-        "text": "Hold for more",
+        "text": "Hold for the menu",
         "near": [
           718,
-          1990
-        ]
-      }
+          2016
+        ],
+        "place": "above"
+      },
+      "hold_at": 21.5
     },
     {
-      "at": 22.1,
-      "say": "Give it a name, like Singer, so you remember what it's for.",
+      "at": 23.5,
+      "say": "Type a name, like singer, and save.",
       "caption": {
         "text": "Name it",
         "near": [
-          728,
-          1700
+          820,
+          780
         ],
-        "delay": 0.2
-      }
+        "place": "above",
+        "delay": 0.5
+      },
+      "hold_at": 27.6
     },
     {
-      "at": 29.0,
-      "say": "Now the pill reads Singer.",
+      "at": 27.8,
+      "say": "The pill now shows its name, singer, plus two hundred.",
       "caption": {
-        "text": "Singer, +200 cents",
+        "text": "Singer, +200c",
         "near": [
-          718,
-          1990
-        ]
+          900,
+          2016
+        ],
+        "place": "above"
       }
     },
     {
-      "at": 30.4,
-      "say": "To remove a pitch, hold it and tap remove. You're still on that pitch, so its pill turns dashed again, ready to keep if you change your mind.",
+      "at": 29.8,
+      "say": "And remove takes away a pitch you don't need any more.",
       "caption": {
         "text": "Remove",
         "near": [
-          440,
-          1860
-        ]
+          560,
+          1843
+        ],
+        "place": "above",
+        "delay": 2.0
       }
     }
   ]

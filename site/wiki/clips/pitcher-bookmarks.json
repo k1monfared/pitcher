@@ -1,0 +1,44 @@
+{
+  "id": "pitcher-bookmarks",
+  "title": "Bookmarks",
+  "summary": "Mark a spot with a gold pin, name it, jump back to it with a tap and drag it somewhere else. The loops and bookmarks list shows them all.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 30.892,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 5.678,
+      "text": "Bookmarks mark a spot in the song. Tap bookmark, and a gold pin appears at the playhead."
+    },
+    {
+      "from": 6.378,
+      "to": 9.981,
+      "text": "Hold the pin to rename or delete it. Let's name it solo."
+    },
+    {
+      "from": 15.078,
+      "to": 19.18,
+      "text": "Tap the wave to go somewhere else, then tap the pin to jump straight back."
+    },
+    {
+      "from": 20.278,
+      "to": 22.046,
+      "text": "Hold and drag a pin to move it."
+    },
+    {
+      "from": 23.478,
+      "to": 26.209,
+      "text": "Loops and bookmarks, at the bottom, lists them all."
+    },
+    {
+      "from": 26.909,
+      "to": 29.784,
+      "text": "Turn a loop off here, and it turns grey on the lane."
+    }
+  ]
+}

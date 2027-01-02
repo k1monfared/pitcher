@@ -1,5 +1,6 @@
 - Save and share
     - Save a pitch as a file
+        - ![Save as a file, narrated: name, format, folder, speed and loops, then share](clips/pitcher-save.mp4)
         - Tap a kept pitch to play it, then tap it again to open the file sheet.
         - Choose the file name, the format (WAV, MP3, M4A or Opus) and the folder. The default folder is Music/pitcher, and you can change it in Settings.
         - Tick "At the current speed" to save at your practice speed, or "Only the enabled loops" to save just the loops that are on.

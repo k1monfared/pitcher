@@ -1,10 +1,10 @@
 {
   "id": "pitcher-keep",
   "title": "Keep the pitches you like",
-  "summary": "Keep a pitch with one tap on its dashed pill, switch between kept pitches and the original, and hold a pill to rename or remove it.",
+  "summary": "Tap the dashed pill to keep a pitch. Kept pitches switch with one tap, and their menu renames or removes them.",
   "voice": "af_bella",
   "speed": 0.95,
-  "duration": 48.995,
+  "duration": 38.936,
   "size": [
     720,
     1600
@@ -12,48 +12,43 @@
   "narration": [
     {
       "from": 0.25,
-      "to": 6.422,
-      "text": "Found a pitch you like? Keep it, and you can come back to it with one tap. Let's go up two semitones."
+      "to": 3.944,
+      "text": "When you find a pitch you like, keep it. Here, up two semitones."
     },
     {
-      "from": 7.122,
-      "to": 11.15,
-      "text": "A dashed pill shows up on the shelf for the new pitch. Tap it to keep it."
+      "from": 5.15,
+      "to": 8.001,
+      "text": "Tap the dashed pill to keep it. It turns solid."
     },
     {
-      "from": 11.85,
-      "to": 14.762,
-      "text": "Now let's make another one, two semitones down."
+      "from": 8.701,
+      "to": 11.722,
+      "text": "Go down to minus two hundred, and keep that one too."
     },
     {
-      "from": 15.65,
-      "to": 17.403,
-      "text": "Tap its pill to keep this one too."
+      "from": 14.101,
+      "to": 17.12,
+      "text": "Now one tap switches between them and the original."
     },
     {
-      "from": 18.103,
-      "to": 24.584,
-      "text": "Switching is a single tap. Back to the original, up to plus two hundred, and down to minus two hundred."
+      "from": 20.401,
+      "to": 23.038,
+      "text": "Hold a pill for its menu, and choose rename."
     },
     {
-      "from": 25.284,
-      "to": 30.306,
-      "text": "Hold a pill for more. You can save it as a file, share it, rename it, or remove it."
+      "from": 25.601,
+      "to": 27.713,
+      "text": "Type a name, like singer, and save."
     },
     {
-      "from": 31.006,
-      "to": 34.142,
-      "text": "Give it a name, like Singer, so you remember what it's for."
+      "from": 29.901,
+      "to": 32.986,
+      "text": "The pill now shows its name, singer, plus two hundred."
     },
     {
-      "from": 37.906,
-      "to": 39.242,
-      "text": "Now the pill reads Singer."
-    },
-    {
-      "from": 39.942,
-      "to": 48.544,
-      "text": "To remove a pitch, hold it and tap remove. You're still on that pitch, so its pill turns dashed again, ready to keep if you change your mind."
+      "from": 33.686,
+      "to": 36.567,
+      "text": "And remove takes away a pitch you don't need any more."
     }
   ]
 }

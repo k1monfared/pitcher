@@ -1,5 +1,6 @@
 - Library
     - Your songs
+        - ![The library, narrated: import, open, share or save a song package, and delete](clips/pitcher-library.mp4)
         - The Library lists every song you imported, with how many pitches each has. Each song keeps its pitches, loops and bookmarks, so you pick up where you left off.
         - Tap a song to open it. Back from the Library returns you to the song you had open.
         - ![The library](../assets/android/modern-library.png)

@@ -1,0 +1,49 @@
+{
+  "id": "pitcher-save",
+  "title": "Save as a file",
+  "summary": "Save a kept pitch as an audio file: pick its name, format and folder, keep the practice speed or only the loops, then share it.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 42.432,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 5.036,
+      "text": "To use a pitch outside pitcher, save it as a file. Tap the pitch that's playing."
+    },
+    {
+      "from": 5.736,
+      "to": 6.849,
+      "text": "Give the file a name."
+    },
+    {
+      "from": 15.136,
+      "to": 20.348,
+      "text": "Roll the knob to pick the format: wav, mp3, m4a or opus."
+    },
+    {
+      "from": 21.048,
+      "to": 27.363,
+      "text": "Further down, choose whether the file keeps your practice speed, and whether it holds only the enabled loops."
+    },
+    {
+      "from": 29.448,
+      "to": 32.703,
+      "text": "Change picks another folder, with the phone's folder picker."
+    },
+    {
+      "from": 34.848,
+      "to": 37.781,
+      "text": "Save file writes it, and the button reads saved."
+    },
+    {
+      "from": 39.448,
+      "to": 41.314,
+      "text": "Share hands the file to another app."
+    }
+  ]
+}

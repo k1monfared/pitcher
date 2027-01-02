@@ -1,0 +1,78 @@
+{
+  "id": "pitcher-settings",
+  "app": "pitcher",
+  "title": "Settings",
+  "summary": "Keep the screen on, turn the small vibrations off, pick the folder for saved files, and replay the guided tour.",
+  "source": "videos/sources/pitcher-settings/pitcher-settings.mp4",
+  "taps": "videos/sources/pitcher-settings/taps.json",
+  "cuts": [
+    [
+      15.5,
+      19.5
+    ]
+  ],
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "The gear opens the settings.",
+      "caption": {
+        "text": "Settings",
+        "near": [
+          983,
+          212
+        ],
+        "place": "below"
+      },
+      "hold_at": 1.5
+    },
+    {
+      "at": 3.9,
+      "say": "Keep screen on stops the phone from sleeping while you practice.",
+      "caption": {
+        "text": "Keep screen on",
+        "near": [
+          945,
+          466
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 6.9,
+      "say": "Haptics are the small vibrations you feel on a tap. Turn them off here.",
+      "caption": {
+        "text": "Haptics",
+        "near": [
+          945,
+          624
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 9.9,
+      "say": "Saves sets the folder where saved files go.",
+      "caption": {
+        "text": "Default folder",
+        "near": [
+          292,
+          696
+        ],
+        "place": "below",
+        "delay": 1.3
+      }
+    },
+    {
+      "at": 22.2,
+      "say": "And replay the tour walks you through pitcher again.",
+      "caption": {
+        "text": "Replay the tour",
+        "near": [
+          239,
+          1518
+        ],
+        "place": "above"
+      }
+    }
+  ]
+}

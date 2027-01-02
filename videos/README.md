@@ -65,3 +65,22 @@ lines, -14.1 LUFS overall.
 Music: "Sense Of Purpose" and "Spring At Last" by HoliznaCC0, from
 [Spring at last (LOFI TAPE)](https://freemusicarchive.org/music/holiznacc0/spring-at-last-lofi-tape),
 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## The pitcher clips
+
+Ten clips, built with `af_bella` at speed 0.95, in `../site/wiki/clips/`, and shown on the guide pages:
+
+| Clip | Length | Guide page |
+|---|---|---|
+| `pitcher-tuner` | 35.3 s | Find the key |
+| `pitcher-keep` | 38.9 s | Keep pitches |
+| `pitcher-shift` | 41.5 s | Change the pitch |
+| `pitcher-snap` | 25.9 s | Change the pitch |
+| `pitcher-loops` | 41.5 s | Loops, bookmarks and speed |
+| `pitcher-bookmarks` | 30.9 s | Loops, bookmarks and speed |
+| `pitcher-speed` | 40.5 s | Loops, bookmarks and speed |
+| `pitcher-save` | 42.4 s | Save and share |
+| `pitcher-library` | 41.8 s | Library |
+| `pitcher-settings` | 24.7 s | Settings |
+
+They show pitcher 2.6.6. `sources/SKIPPED.md` lists what the recordings leave out. The save, library and settings clips shorten the waits in the phone's file and folder pickers.

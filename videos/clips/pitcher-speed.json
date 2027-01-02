@@ -1,0 +1,84 @@
+{
+  "id": "pitcher-speed",
+  "app": "pitcher",
+  "title": "Play slower or faster",
+  "summary": "Hold speed and slide to change the tempo from 0.5x to 2x without changing the pitch, and slow a loop down to practice it.",
+  "source": "videos/sources/pitcher-speed/pitcher-speed.mp4",
+  "taps": "videos/sources/pitcher-speed/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "Speed changes the tempo without touching the pitch. Start the song.",
+      "caption": {
+        "text": "Play",
+        "near": [
+          344,
+          1811
+        ],
+        "place": "above"
+      },
+      "hold_at": 1.5
+    },
+    {
+      "at": 3.2,
+      "say": "Hold speed and slide down to slow it, here to half speed. The pitch stays at plus two hundred.",
+      "caption": {
+        "text": "Hold and slide",
+        "near": [
+          768,
+          1870
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 8.8,
+      "say": "Slide up to play faster, up to two times.",
+      "caption": {
+        "text": "Up to 2x",
+        "near": [
+          768,
+          1870
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 15.0,
+      "say": "A tap on speed takes it back to normal.",
+      "caption": {
+        "text": "Tap for 1x",
+        "near": [
+          768,
+          1870
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 18.6,
+      "say": "Slowing a loop down is a good way to practice. Make a loop, turn on repeat, and go to its start.",
+      "caption": {
+        "text": "Loop it",
+        "near": [
+          300,
+          1282
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 24.8,
+      "say": "Set the speed to point seven, and the loop plays slowly, over and over, still in the new key.",
+      "caption": {
+        "text": "0.7x, same pitch",
+        "near": [
+          768,
+          1870
+        ],
+        "place": "below",
+        "delay": 1.5
+      }
+    }
+  ]
+}

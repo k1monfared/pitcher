@@ -1,0 +1,49 @@
+{
+  "id": "pitcher-shift",
+  "title": "Shift the pitch",
+  "summary": "Slide or flick anywhere to change the key while the song plays, use the buttons for steps of 100, 10 or 1 cents, or type an exact value.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 41.474,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 4.97,
+      "text": "pitcher changes the key of a song without changing its speed. Start it playing."
+    },
+    {
+      "from": 5.67,
+      "to": 9.663,
+      "text": "Slide up anywhere on the screen to raise the pitch, and down to lower it."
+    },
+    {
+      "from": 12.77,
+      "to": 16.713,
+      "text": "Flick it, and the number keeps going for a moment after your finger lifts."
+    },
+    {
+      "from": 17.413,
+      "to": 23.345,
+      "text": "The buttons take exact steps. A hundred cents is one semitone, and ten and one are finer."
+    },
+    {
+      "from": 24.045,
+      "to": 32.26,
+      "text": "For an exact value, tap the number and type it, anything from minus twelve hundred to twelve hundred. Here, minus one fifty."
+    },
+    {
+      "from": 32.959,
+      "to": 37.733,
+      "text": "And the song plays at exactly minus one fifty, down one and a half semitones."
+    },
+    {
+      "from": 38.433,
+      "to": 41.024,
+      "text": "Double tap the number to go back to the original."
+    }
+  ]
+}

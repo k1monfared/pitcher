@@ -1,0 +1,11 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.64,"x":983,"y":212,"what":"tap the gear"},
+{"t":4.07,"x":945,"y":466,"what":"tap Keep screen on"},
+{"t":5.53,"x":945,"y":466,"what":"tap Keep screen on again"},
+{"t":7.1,"x":945,"y":624,"what":"tap Haptics"},
+{"t":8.46,"x":945,"y":624,"what":"tap Haptics again"},
+{"t":10.18,"x":540,"y":1900,"what":"scroll down, start"},
+{"t":11.08,"x":540,"y":900,"what":"scroll down, end"},
+{"t":13.77,"x":292,"y":696,"what":"tap Choose default folder"},
+{"t":22.37,"x":239,"y":1518,"what":"tap Replay the tour"}
+]}

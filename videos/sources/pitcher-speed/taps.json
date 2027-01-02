@@ -1,0 +1,16 @@
+{"width":1080,"height":2400,"events":[
+{"t":1.68,"x":344,"y":1811,"what":"tap play"},
+{"t":3.42,"x":768,"y":1811,"what":"hold speed and slide down, start"},
+{"t":5.46,"x":768,"y":2386,"what":"hold speed and slide down, end"},
+{"t":9.01,"x":768,"y":1811,"what":"hold speed and slide up, start"},
+{"t":11.69,"x":768,"y":661,"what":"hold speed and slide up, end"},
+{"t":15.25,"x":768,"y":1811,"what":"tap speed"},
+{"t":17.03,"x":344,"y":1811,"what":"tap pause"},
+{"t":18.83,"x":250,"y":1282,"what":"drag above the wave, start"},
+{"t":19.96,"x":350,"y":1282,"what":"drag above the wave, end"},
+{"t":21.93,"x":964,"y":1811,"what":"tap the repeat button"},
+{"t":23.28,"x":252,"y":1540,"what":"tap the wave"},
+{"t":25.02,"x":768,"y":1811,"what":"hold speed and slide down, start"},
+{"t":26.11,"x":768,"y":2156,"what":"hold speed and slide down, end"},
+{"t":28.45,"x":344,"y":1811,"what":"tap play"}
+]}

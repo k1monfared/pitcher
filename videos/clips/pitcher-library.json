@@ -1,0 +1,95 @@
+{
+  "id": "pitcher-library",
+  "app": "pitcher",
+  "title": "The library",
+  "summary": "Every song you open is kept in the library: import one from the phone, open it, share or save it with its pitches, loops and bookmarks, or delete it.",
+  "source": "videos/sources/pitcher-library/pitcher-library.mp4",
+  "taps": "videos/sources/pitcher-library/taps.json",
+  "cuts": [
+    [
+      0.4,
+      2.9
+    ],
+    [
+      6.0,
+      8.3
+    ]
+  ],
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "The library keeps every song you've opened in pitcher.",
+      "caption": {
+        "text": "Library",
+        "near": [
+          131,
+          212
+        ],
+        "place": "below"
+      },
+      "hold_at": 3.5
+    },
+    {
+      "at": 5.4,
+      "say": "Import adds a song from your phone. Pick the file, and it opens.",
+      "caption": {
+        "text": "Import",
+        "near": [
+          751,
+          233
+        ],
+        "place": "below"
+      }
+    },
+    {
+      "at": 17.4,
+      "say": "Back in the library, it's on the list. Tap any song to open it.",
+      "caption": {
+        "text": "Tap a song",
+        "near": [
+          166,
+          623
+        ],
+        "place": "below",
+        "delay": 1.5
+      }
+    },
+    {
+      "at": 23.2,
+      "say": "More has the rest. Share song package sends the song with its pitches, loops and bookmarks.",
+      "caption": {
+        "text": "Share song package",
+        "near": [
+          840,
+          791
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 29.6,
+      "say": "Save song package keeps the same package as a file.",
+      "caption": {
+        "text": "Save song package",
+        "near": [
+          832,
+          917
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 37.8,
+      "say": "Delete asks first, because it also removes the song's pitches, loops and bookmarks. Keep leaves it where it is.",
+      "caption": {
+        "text": "Delete asks first",
+        "near": [
+          727,
+          1043
+        ],
+        "place": "above",
+        "delay": 0.3
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "pitcher-bookmarks",
+  "app": "pitcher",
+  "title": "Bookmarks",
+  "summary": "Mark a spot with a gold pin, name it, jump back to it with a tap and drag it somewhere else. The loops and bookmarks list shows them all.",
+  "source": "videos/sources/pitcher-bookmarks/pitcher-bookmarks.mp4",
+  "taps": "videos/sources/pitcher-bookmarks/taps.json",
+  "beats": [
+    {
+      "at": 0.0,
+      "say": "Bookmarks mark a spot in the song. Tap bookmark, and a gold pin appears at the playhead.",
+      "caption": {
+        "text": "Bookmark",
+        "near": [
+          156,
+          1161
+        ],
+        "place": "above"
+      },
+      "hold_at": 1.6
+    },
+    {
+      "at": 3.3,
+      "say": "Hold the pin to rename or delete it. Let's name it solo.",
+      "caption": {
+        "text": "Hold the pin",
+        "near": [
+          330,
+          1340
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 12.0,
+      "say": "Tap the wave to go somewhere else, then tap the pin to jump straight back.",
+      "caption": {
+        "text": "Tap the pin to jump back",
+        "near": [
+          330,
+          1340
+        ],
+        "place": "above",
+        "delay": 3.5
+      }
+    },
+    {
+      "at": 17.2,
+      "say": "Hold and drag a pin to move it.",
+      "caption": {
+        "text": "Hold and drag",
+        "near": [
+          385,
+          1340
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 20.4,
+      "say": "Loops and bookmarks, at the bottom, lists them all.",
+      "caption": {
+        "text": "Loops & bookmarks",
+        "near": [
+          540,
+          2190
+        ],
+        "place": "above"
+      }
+    },
+    {
+      "at": 22.6,
+      "say": "Turn a loop off here, and it turns grey on the lane.",
+      "caption": {
+        "text": "Loop off",
+        "near": [
+          794,
+          1719
+        ],
+        "place": "above"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "pitcher-snap",
+  "title": "Snap to semitones",
+  "summary": "With snap on, the pitch moves in 20 cent steps and settles on whole semitones, and the interval is named above the number.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 25.95,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 3.66,
+      "text": "Snap helps you land on whole semitones. Start the song."
+    },
+    {
+      "from": 4.36,
+      "to": 7.385,
+      "text": "With snap off, the pitch moves one cent at a time."
+    },
+    {
+      "from": 8.085,
+      "to": 8.995,
+      "text": "Turn snap on."
+    },
+    {
+      "from": 9.885,
+      "to": 16.9,
+      "text": "Now the number moves in twenty cent steps and catches on each semitone. The interval is named right above it."
+    },
+    {
+      "from": 17.6,
+      "to": 18.794,
+      "text": "The same going down."
+    },
+    {
+      "from": 20.4,
+      "to": 23.328,
+      "text": "Turn snap off, and the pitch moves freely again."
+    }
+  ]
+}

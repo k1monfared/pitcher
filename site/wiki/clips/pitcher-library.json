@@ -1,0 +1,44 @@
+{
+  "id": "pitcher-library",
+  "title": "The library",
+  "summary": "Every song you open is kept in the library: import one from the phone, open it, share or save it with its pitches, loops and bookmarks, or delete it.",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "duration": 41.833,
+  "size": [
+    720,
+    1600
+  ],
+  "narration": [
+    {
+      "from": 0.25,
+      "to": 3.348,
+      "text": "The library keeps every song you've opened in pitcher."
+    },
+    {
+      "from": 4.048,
+      "to": 8.172,
+      "text": "Import adds a song from your phone. Pick the file, and it opens."
+    },
+    {
+      "from": 13.748,
+      "to": 17.553,
+      "text": "Back in the library, it's on the list. Tap any song to open it."
+    },
+    {
+      "from": 19.548,
+      "to": 25.255,
+      "text": "More has the rest. Share song package sends the song with its pitches, loops and bookmarks."
+    },
+    {
+      "from": 25.955,
+      "to": 29.259,
+      "text": "Save song package keeps the same package as a file."
+    },
+    {
+      "from": 34.155,
+      "to": 41.383,
+      "text": "Delete asks first, because it also removes the song's pitches, loops and bookmarks. Keep leaves it where it is."
+    }
+  ]
+}

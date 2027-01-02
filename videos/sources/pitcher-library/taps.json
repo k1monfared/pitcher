@@ -1,0 +1,18 @@
+{"width":1080,"height":2400,"events":[
+{"t":3.67,"x":131,"y":212,"what":"tap Library"},
+{"t":5.65,"x":751,"y":233,"what":"tap Import"},
+{"t":8.47,"x":73,"y":191,"what":"open the picker menu"},
+{"t":10.5,"x":441,"y":856,"what":"tap the phone storage"},
+{"t":12.97,"x":724,"y":1185,"what":"tap Music"},
+{"t":15.01,"x":346,"y":1809,"what":"tap the song file"},
+{"t":17.61,"x":131,"y":212,"what":"tap Library"},
+{"t":19.67,"x":166,"y":623,"what":"tap a song"},
+{"t":21.38,"x":131,"y":212,"what":"tap Library"},
+{"t":23.38,"x":962,"y":644,"what":"tap More"},
+{"t":25.43,"x":840,"y":791,"what":"tap Share song package"},
+{"t":29.78,"x":962,"y":644,"what":"tap More"},
+{"t":31.83,"x":832,"y":917,"what":"tap Save song package"},
+{"t":38.0,"x":962,"y":644,"what":"tap More"},
+{"t":40.05,"x":727,"y":1043,"what":"tap Delete"},
+{"t":42.29,"x":631,"y":1375,"what":"tap Keep"}
+]}
