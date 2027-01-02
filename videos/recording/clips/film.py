@@ -6,7 +6,7 @@ c.start(); c.tap('Play', 'tap play', 'the song plays'); c.stop()
 stop() pulls the recording, lines the touches up with the picture and writes clips/<id>/:
 <id>.mp4 (steady 30 fps, no sound), taps.json, README.md, and check.png for reviewing.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 sys.path.insert(0, os.path.expanduser('~/patreon-media'))
 os.chdir(os.path.expanduser('~/patreon-media'))
 from ui import *
@@ -79,18 +79,29 @@ class Clip:
 
 def finish(id, w=1080, h=2400, crf=16):
     """Match touches to the picture, then write the clip and its files. Can be run again on its own."""
-    d = json.load(open(f'clips/raw/{id}.json')); raw = f'clips/raw/{id}.mp4'; P = packets(raw); off = []
+    d = json.load(open(f'clips/raw/{id}.json')); raw = f'clips/raw/{id}.mp4'; P = packets(raw); off = []; w, h = d.get('w', w), d.get('h', h)
     for e in d['ev']:                       # a touch on a still screen: the next frame is its reaction
         if e.get('note') or not e.get('react'): continue
         before = [p for p in P if p < e['t']-.12]; after = [p for p in P if p >= e['t']-.12]
         if after and (not before or after[0]-before[-1] > .45) and after[0]-e['t'] < .45: e['hit'] = after[0]; off.append(after[0]-e['t'])
-    off.sort(); m = off[len(off)//2] if off else .05
+    off.sort(); m = d.get('offset', off[len(off)//2] if off else .05)
     spread = (off[-1]-off[0]) if off else None
     for e in d['ev']: e['tv'] = max(0, e.get('hit', e['t']+m))
     a = d.get('cut_from', 0); b = d.get('cut_to', d['end']+m)
+    # Where the picture stays still for long, keep 0.5 s after it settles and 1.2 s before it moves again. Nothing visible is lost.
+    o = subprocess.run(['nice','ffmpeg','-nostdin','-hide_banner','-i',raw,'-vf',f'tpad=stop_mode=clone:stop_duration=5,fps={FPS},scale=540:-2,freezedetect=n=0.0004:d=2','-f','null','-'],capture_output=True,text=True).stderr
+    v = [float(x) for x in re.findall(r'freeze_(?:start|end): ([\d.]+)', o)]; still = []
+    for p, q in zip(v[::2], v[1::2]):
+        K = [p, *sorted(e['tv'] for e in d['ev'] if p < e['tv'] < q), q]
+        still += [(x+.5, y-1.2) for x, y in zip(K, K[1:]) if y-x > 2.2 and a < x and y < b]
+    if not d.get('squeeze', True): still = []
+    squash = lambda t: t - sum(max(0, min(t, v)-u) for u, v in still)
+    for e in d['ev']: e['tv'] = squash(e['tv'])
+    sel = '+'.join(f'between(t,{u-a:.3f},{v-a-1/FPS:.3f})' for u, v in still) or '0'
     out = f'clips/{id}'; os.makedirs(out, exist_ok=True)
-    subprocess.run(['nice','ffmpeg','-nostdin','-loglevel','error','-y','-i',raw,'-map','0:v:0','-an','-vf',f'tpad=stop_mode=clone:stop_duration=5,fps={FPS},trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf',str(crf),'-map_metadata','-1','-movflags','+faststart',f'{out}/{id}.mp4'],check=True)
-    T = sorted((e for e in d['ev'] if not e.get('note') and a <= e['tv'] < b), key=lambda e: e['tv'])
+    subprocess.run(['nice','ffmpeg','-nostdin','-loglevel','error','-y','-i',raw,'-map','0:v:0','-an','-vf',f'tpad=stop_mode=clone:stop_duration=5,fps={FPS},trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS,select=\'not({sel})\',setpts=N/{FPS}/TB,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf',str(crf),'-map_metadata','-1','-movflags','+faststart',f'{out}/{id}.mp4'],check=True)
+    b = a + squash(b) - squash(a); a = squash(a)
+    T = sorted((e for e in d['ev'] if not e.get('note') and a <= e['tv'] <= b), key=lambda e: e['tv'])
     with open(f'{out}/taps.json','w') as f:
         f.write(f'{{"width":{w},"height":{h},"events":[\n'+',\n'.join(json.dumps(dict(t=round(e['tv']-a,2),x=e['x'],y=e['y'],what=e['what']),separators=(',',':')) for e in T)+'\n]}\n')
     R = [e for e in sorted(d['ev'], key=lambda e: e['tv']) if e.get('see') and a <= e['tv'] < b]
