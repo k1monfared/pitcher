@@ -35,6 +35,12 @@ def duration(path):
     return float(out)
 
 
+def size(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                          "-of", "csv=p=0", str(path)], check=True, capture_output=True, text=True).stdout
+    return [int(v) for v in out.strip().split(",")]
+
+
 def vtt_time(t):
     h, rest = divmod(t, 3600)
     m, s = divmod(rest, 60)
@@ -54,12 +60,16 @@ def build(spec_path, clips_dir, out_dir):
     out_dir.mkdir(parents=True, exist_ok=True)
     lengths = [duration(c) for c in clips]
 
-    # Video: each clip fades in from and out to black, then they are joined end to end.
+    # Video: every clip is fitted, with dark bars where the shape differs, into the size of
+    # the first clip (or the spec's "size"), fades in from and out to black, then they are
+    # joined end to end.
+    w, h = spec.get("size") or size(clips[0])
     inputs, parts = [], []
     for i, (clip, length) in enumerate(zip(clips, lengths)):
         inputs += ["-i", str(clip)]
         half = GAP / 2
-        parts.append(f"[{i}:v]fade=t=in:st=0:d={half},fade=t=out:st={length - half:.3f}:d={half},setsar=1[v{i}]")
+        parts.append(f"[{i}:v]scale={w}:{h}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                     f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:color=0x101422,fade=t=in:st=0:d={half},fade=t=out:st={length - half:.3f}:d={half},setsar=1[v{i}]")
         parts.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=mono[a{i}]")
     n = len(clips)
     total = sum(lengths)

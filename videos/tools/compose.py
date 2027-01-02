@@ -8,7 +8,8 @@ of narration, and a short caption that is drawn next to the thing it talks about
 the top of the screen. When a line is longer than its part of the recording, the video
 holds still on one frame (by default the beat's last frame, or `hold_at`) until the
 line is done, so nothing is rushed. Every tap in the taps file gets a ripple where the
-finger landed, moved in time with any holds.
+finger landed, moved in time with any holds. A spec can also leave parts of the
+recording out with "cuts", for instance a screen that only an emulator shows.
 
 Writes DIR/<id>.mp4, DIR/<id>.vtt (the narration as subtitles) and DIR/<id>.json (the
 timings, used by assemble.py).
@@ -31,16 +32,51 @@ FONT = ROOT / "videos" / "fonts" / "Inter-SemiBold.otf"
 FPS = 30
 LEAD = 0.25          # seconds of picture before a line starts
 TAIL = 0.45          # seconds after a line before the next beat
-WIDTH = 720          # output width; height keeps the recording's shape
+WIDTH = 720          # output width unless the spec sets "width"; height keeps the recording's shape
 ACCENT = (122, 162, 255)
 PANEL = (16, 20, 34, 235)
 RIPPLE = 0.6         # seconds a tap ripple lasts
+MOVES = ("drag", "scroll", "slide", "flick")  # touches drawn as a moving dot, from "... start" to "... end"
 
 
 def load(spec_path):
     spec = json.loads(pathlib.Path(spec_path).read_text())
     taps = json.loads((ROOT / spec["taps"]).read_text()) if spec.get("taps") else {"events": []}
     return spec, taps
+
+
+def apply_cuts(spec, taps, source, duration):
+    """Leaves out the spec's "cuts", [[from, to], ...] in the recording's seconds (to may be
+    past the end). Beats, holds and taps stay written in the recording's own times: they
+    are moved here, and taps inside a cut are dropped. Returns the trimmed recording."""
+    cuts = sorted((a, min(b, duration)) for a, b in spec.get("cuts", []))
+    if not cuts:
+        return spec, taps, source, duration
+
+    def moved(t):
+        shift = 0.0
+        for a, b in cuts:
+            if t >= b:
+                shift += b - a
+            elif t > a:
+                return a - shift
+        return t - shift
+
+    inside = lambda t: any(a < t < b for a, b in cuts)
+    spec = json.loads(json.dumps(spec))
+    for beat in spec["beats"]:
+        beat["at"] = moved(beat["at"])
+        if "hold_at" in beat:
+            beat["hold_at"] = moved(beat["hold_at"])
+    taps = {**taps, "events": [{**e, "t": moved(e["t"])} for e in taps["events"] if not inside(e["t"])]}
+    keep = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in cuts)
+    cache = ROOT / "videos" / ".cache" / "cuts"
+    cache.mkdir(parents=True, exist_ok=True)
+    out = cache / f"{spec['id']}.mp4"
+    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(source), "-an", "-vf",
+                    f"fps={FPS},select='not({keep})',setpts=N/{FPS}/TB", "-c:v", "libx264", "-crf", "12",
+                    "-preset", "fast", str(out)], check=True)
+    return spec, taps, out, probe(out)[2]
 
 
 def probe(path):
@@ -92,14 +128,15 @@ def to_output(segments, t_src):
     return 0.0
 
 
-def caption_image(text, scale):
-    font = ImageFont.truetype(str(FONT), round(44 * scale * 1.5))
+def caption_image(text, u):
+    """u is the output width over 720, so captions are the same size on every clip."""
+    font = ImageFont.truetype(str(FONT), round(44 * u))
     box = font.getbbox(text)
-    pad_x, pad_y = round(30 * scale * 1.5), round(20 * scale * 1.5)
+    pad_x, pad_y = round(30 * u), round(20 * u)
     w, h = box[2] - box[0] + 2 * pad_x, box[3] - box[1] + 2 * pad_y
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle([0, 0, w - 1, h - 1], radius=h // 2, fill=PANEL, outline=ACCENT + (255,), width=max(2, round(3 * scale)))
+    d.rounded_rectangle([0, 0, w - 1, h - 1], radius=h // 2, fill=PANEL, outline=ACCENT + (255,), width=max(2, round(2 * u)))
     d.text((pad_x - box[0], pad_y - box[1]), text, font=font, fill=(255, 255, 255, 255))
     return img
 
@@ -139,7 +176,7 @@ def fade(t, start, end, edge=0.2):
     return min(1.0, (t - start) / edge, (end - t) / edge)
 
 
-def overlay(frame, t, captions, ripples, drags, scale):
+def overlay(frame, t, captions, ripples, drags, u):
     layer = Image.new("RGBA", frame.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     for c in captions:
@@ -153,23 +190,23 @@ def overlay(frame, t, captions, ripples, drags, scale):
         draw_pointer(d, c["anchor"], c["pos"], img, c["side"], a)
         layer.alpha_composite(img, c["pos"])
     for r in ripples:
-        u = (t - r["t"]) / RIPPLE
-        if not 0 <= u <= 1:
+        k = (t - r["t"]) / RIPPLE
+        if not 0 <= k <= 1:
             continue
         x, y = r["xy"]
-        rad = (18 + 52 * u) * scale * 1.5
-        a = int(230 * (1 - u))
-        d.ellipse([x - rad, y - rad, x + rad, y + rad], outline=(255, 255, 255, a), width=max(3, round(5 * scale)))
-        dot = 14 * scale * 1.5
-        d.ellipse([x - dot, y - dot, x + dot, y + dot], fill=(255, 255, 255, int(170 * (1 - u))))
+        rad = (18 + 52 * k) * u
+        a = int(230 * (1 - k))
+        d.ellipse([x - rad, y - rad, x + rad, y + rad], outline=(255, 255, 255, a), width=max(3, round(3.3 * u)))
+        dot = 14 * u
+        d.ellipse([x - dot, y - dot, x + dot, y + dot], fill=(255, 255, 255, int(170 * (1 - k))))
     for g in drags:
         if not g["from"] - 0.15 <= t <= g["to"] + 0.3:
             continue
-        u = min(1.0, max(0.0, (t - g["from"]) / max(g["to"] - g["from"], 1e-3)))
-        x = g["a"][0] + (g["b"][0] - g["a"][0]) * u
-        y = g["a"][1] + (g["b"][1] - g["a"][1]) * u
-        dot = 16 * scale * 1.5
-        d.line([g["a"], (x, y)], fill=(255, 255, 255, 90), width=max(4, round(8 * scale)))
+        k = min(1.0, max(0.0, (t - g["from"]) / max(g["to"] - g["from"], 1e-3)))
+        x = g["a"][0] + (g["b"][0] - g["a"][0]) * k
+        y = g["a"][1] + (g["b"][1] - g["a"][1]) * k
+        dot = 16 * u
+        d.line([g["a"], (x, y)], fill=(255, 255, 255, 90), width=max(4, round(5.3 * u)))
         d.ellipse([x - dot, y - dot, x + dot, y + dot], fill=(255, 255, 255, 200))
     return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
 
@@ -184,8 +221,11 @@ def build(spec_path, voice, speed, out_dir):
     spec, taps = load(spec_path)
     source = ROOT / spec["source"]
     src_w, src_h, duration = probe(source)
-    scale = WIDTH / src_w
-    width, height = WIDTH, round(src_h * scale / 2) * 2
+    spec, taps, source, duration = apply_cuts(spec, taps, source, duration)
+    width = spec.get("width", WIDTH)
+    scale = width / src_w
+    height = round(src_h * scale / 2) * 2
+    u = spec.get("ui", width / 720)  # caption and ripple size; "ui" overrides it
     cache = ROOT / "videos" / ".cache" / "tts"
     lines = [narrate.speak(b["say"], voice, speed, cache) for b in spec["beats"]]
     segments, total = plan(spec, lines, duration)
@@ -195,9 +235,9 @@ def build(spec_path, voice, speed, out_dir):
         c = beat.get("caption")
         if not c:
             continue
-        img = caption_image(c["text"], scale)
+        img = caption_image(c["text"], u)
         anchor = (round(c["near"][0] * scale), round(c["near"][1] * scale))
-        pos, side = place(img, anchor, (width, height), c.get("place"), round(40 * scale * 1.5))
+        pos, side = place(img, anchor, (width, height), c.get("place"), round(40 * u))
         start = seg["start"] + c.get("delay", 0.0)
         end = seg["start"] + (seg["b"] - seg["a"]) + seg["extra"] - 0.05
         captions.append({"img": img, "anchor": anchor, "pos": pos, "side": side, "from": start, "to": end})
@@ -205,9 +245,10 @@ def build(spec_path, voice, speed, out_dir):
     events = taps["events"]
     for i, e in enumerate(events):
         at, xy = to_output(segments, e["t"]), (e["x"] * scale, e["y"] * scale)
-        if "drag" in e.get("what", "") and "end" in e.get("what", ""):
+        moving = any(w in e.get("what", "") for w in MOVES)
+        if moving and e.get("what", "").endswith("end"):
             continue
-        if "drag" in e.get("what", "") and i + 1 < len(events):
+        if moving and i + 1 < len(events):
             end = events[i + 1]
             drags.append({"from": at, "to": to_output(segments, end["t"]), "a": xy, "b": (end["x"] * scale, end["y"] * scale)})
         else:
@@ -238,7 +279,7 @@ def build(spec_path, voice, speed, out_dir):
                 break
             current, index = raw, index + 1
         frame = Image.frombytes("RGB", (width, height), current)
-        encoder.stdin.write(overlay(frame, n / FPS, captions, ripples, drags, scale).tobytes())
+        encoder.stdin.write(overlay(frame, n / FPS, captions, ripples, drags, u).tobytes())
     encoder.stdin.close()
     encoder.wait()
     decoder.stdout.close()
