@@ -18,16 +18,19 @@ removed from the merged manifest, since the app only plays local files.
 ## Using the app
 
 **Open a song.** Import an audio or video file from Library, or share one into
-pitcher from another app. Only the audio is kept.
+pitcher from another app. Only the audio is kept. Tap a song's title, in Library
+or at the top of the studio, to rename it and its artist. Rename is also in the
+song's More menu.
 
 **Change the pitch.** Slide up or down anywhere on the big number. Slow movements
 are fine and fast ones are coarse, and a flick keeps going until you touch the
 screen again. The buttons above and below step by 1, 10, or 100 cents. Tap the
 number to type an exact value, double-tap it to go back to the original. Turn on
-snap to land on 20-cent steps with a strong pull to semitones. The interval is
-spelled out above the number.
+Snap the pitch in Settings to land on 20-cent steps with a strong pull to
+semitones. The interval is spelled out above the number.
 
-**Find the key.** Tap tuner. Fill a source and a target note by detecting the
+**Find the key.** Tap the tuning fork at the top, next to Settings, or hold the
+big number. Fill a source and a target note by detecting the
 note at the playhead, picking a bookmark, or typing a note such as `c#4` or
 `a4+37`. The interval between them is shown, and Apply to slider sets the pitch.
 
@@ -44,8 +47,9 @@ note at the playhead, picking a bookmark, or typing a note such as `c#4` or
 - Drag across the lane above the waveform to make a loop.
 - Drag a loop's edge to adjust it. Tap a loop to select it, which outlines it.
 - Hold a loop to rename or delete it.
-- The repeat button cycles through off, all loops, and the selected loop.
-- Bookmark adds a pin at the playhead. Tap a pin to jump to it, hold and drag it to
+- The repeat button cycles through off, all loops, and the selected loop. It is
+  lit, with a dot under it, while a repeat is on.
+- + bookmark, at the bottom beside loops & bookmarks, adds a pin at the playhead. Tap a pin to jump to it, hold and drag it to
   move it, and hold it to rename it. Named bookmarks show on the waveform.
 - Loops and bookmarks lets you turn loops on and off and manage everything in one
   list.
@@ -65,6 +69,10 @@ The pitch does not change.
 
 **Save or share a file.**
 
+- Open the save sheet from the shelf (tap the playing pitch, or hold a pitch and
+  choose save file), or from Library: tap More on a song and choose Save pitched
+  file. From Library, a song at the original moves to its most recently kept
+  pitch first. A song with no kept pitch shows the entry greyed out.
 - Choose the folder, file name, and format (WAV, MP3, M4A, or Opus), and whether to
   include only the enabled loops or to use the current play speed.
 - Save file becomes Saved once that exact file exists, and Share reuses it.

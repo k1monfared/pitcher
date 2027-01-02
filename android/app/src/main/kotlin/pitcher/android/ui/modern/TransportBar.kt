@@ -24,6 +24,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -134,7 +135,11 @@ private fun PlayGlyph(playing: Boolean, tint: Color) {
     }
 }
 
-/** A Spotify-style repeat button, icon only: off, all loops, or one loop. */
+/**
+ * A Spotify-style repeat button, icon only: off, all loops, or one loop. On, it
+ * sits on an accent-tinted pill with a dot under it, since the accent alone is
+ * close to the muted grey when the pitch is at the original.
+ */
 @Composable
 private fun LoopModeButton(
     mode: LoopMode,
@@ -149,15 +154,23 @@ private fun LoopModeButton(
         LoopMode.ALL -> "Repeat all loops"
         LoopMode.ONE -> "Repeat this loop"
     }
-    Box(
+    Column(
         modifier = Modifier
             .width(REPEAT_WIDTH)
+            .clip(RoundedCornerShape(14.dp))
+            .background(if (active) accent.copy(alpha = 0.22f) else Color.Transparent)
             .clickable(onClick = onClick)
-            .padding(vertical = 10.dp)
+            .padding(top = 8.dp, bottom = 4.dp)
             .semantics { contentDescription = description },
-        contentAlignment = Alignment.Center,
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         RepeatGlyph(tint = tint, one = mode == LoopMode.ONE)
+        Box(
+            modifier = Modifier
+                .padding(top = 3.dp)
+                .size(4.dp)
+                .background(if (active) accent else Color.Transparent, CircleShape),
+        )
     }
 }
 

@@ -76,6 +76,7 @@ fun ModernApp(
                 },
                 onClose = { if (vm.current != null) showLibrary = false },
                 onboarding = onboarding,
+                onOpenExport = { showExport = true },
             )
         } else {
             StudioScreen(

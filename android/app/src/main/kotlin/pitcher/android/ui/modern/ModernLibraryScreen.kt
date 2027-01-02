@@ -41,6 +41,7 @@ fun ModernLibraryScreen(
     onOpen: () -> Unit,
     onClose: () -> Unit,
     onboarding: OnboardingTargets? = null,
+    onOpenExport: () -> Unit = {},
 ) {
     val launcher = rememberLauncherForActivityResult(
         ActivityResultContracts.OpenDocument(),
@@ -70,6 +71,21 @@ fun ModernLibraryScreen(
             saving = track
             saver.launch(SongPackage.fileName(track))
         },
+        onRename = { track, title, artist -> vm.renameTrack(track, title, artist) },
+        canSavePitchedFile = { track ->
+            val open = vm.current?.id == track.id
+            canSavePitchedFile(
+                isOpen = open,
+                openCents = vm.faderCents,
+                keptCount = if (open) vm.variants.size else track.variantCount,
+            )
+        },
+        onSavePitchedFile = { track ->
+            if (vm.openForExport(track)) {
+                onOpen()
+                onOpenExport()
+            }
+        },
         onboarding = onboarding,
     )
 }
@@ -87,6 +103,9 @@ fun LibraryContent(
     onDelete: (Track) -> Unit,
     onSharePackage: (Track) -> Unit = {},
     onSavePackage: (Track) -> Unit = {},
+    onRename: (Track, String, String) -> Unit = { _, _, _ -> },
+    canSavePitchedFile: (Track) -> Boolean = { it.variantCount > 0 },
+    onSavePitchedFile: (Track) -> Unit = {},
     onboarding: OnboardingTargets? = null,
 ) {
     Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
@@ -151,6 +170,9 @@ fun LibraryContent(
                         onDelete = { onDelete(track) },
                         onSharePackage = { onSharePackage(track) },
                         onSavePackage = { onSavePackage(track) },
+                        onRename = { title, artist -> onRename(track, title, artist) },
+                        canSavePitchedFile = canSavePitchedFile(track),
+                        onSavePitchedFile = { onSavePitchedFile(track) },
                     )
                     HorizontalDivider()
                 }
@@ -166,9 +188,24 @@ private fun SongRow(
     onDelete: () -> Unit,
     onSharePackage: () -> Unit,
     onSavePackage: () -> Unit,
+    onRename: (String, String) -> Unit = { _, _ -> },
+    canSavePitchedFile: Boolean = false,
+    onSavePitchedFile: () -> Unit = {},
 ) {
     var confirmDelete by remember { mutableStateOf(false) }
     var menuOpen by remember { mutableStateOf(false) }
+    var renaming by remember { mutableStateOf(false) }
+    if (renaming) {
+        SongRenameDialog(
+            initialTitle = track.title,
+            initialArtist = track.artist,
+            onConfirm = { title, artist ->
+                renaming = false
+                onRename(title, artist)
+            },
+            onDismiss = { renaming = false },
+        )
+    }
     if (confirmDelete) {
         AlertDialog(
             onDismissRequest = { confirmDelete = false },
@@ -199,8 +236,10 @@ private fun SongRow(
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
         Column(modifier = Modifier.weight(1f)) {
+            // The title renames the song; the rest of the row opens it.
             Text(
                 track.title.ifBlank { "(untitled)" },
+                modifier = Modifier.clickable(onClickLabel = "Rename") { renaming = true },
                 style = MaterialTheme.typography.bodyLarge,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
@@ -223,6 +262,23 @@ private fun SongRow(
         Box {
             TextButton(onClick = { menuOpen = true }) { Text("More") }
             DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                DropdownMenuItem(
+                    text = {
+                        Text(if (canSavePitchedFile) "Save pitched file" else "Save pitched file (keep a pitch first)")
+                    },
+                    enabled = canSavePitchedFile,
+                    onClick = {
+                        menuOpen = false
+                        onSavePitchedFile()
+                    },
+                )
+                DropdownMenuItem(
+                    text = { Text("Rename") },
+                    onClick = {
+                        menuOpen = false
+                        renaming = true
+                    },
+                )
                 DropdownMenuItem(
                     text = { Text("Share song package") },
                     onClick = {

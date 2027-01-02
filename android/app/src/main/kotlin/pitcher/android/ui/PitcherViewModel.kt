@@ -112,6 +112,8 @@ class PitcherViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var hapticsEnabled by mutableStateOf(true)
         private set
+    var snapEnabled by mutableStateOf(false)
+        private set
     var followPlayhead by mutableStateOf(true)
         private set
     var onboardingActive by mutableStateOf(false)
@@ -154,6 +156,7 @@ class PitcherViewModel(app: Application) : AndroidViewModel(app) {
     init {
         keepScreenOn = prefs.getBoolean("keep_screen_on", true)
         hapticsEnabled = prefs.getBoolean("haptics", true)
+        snapEnabled = prefs.getBoolean("snap", false)
         followPlayhead = prefs.getBoolean("follow_playhead", true)
         onboardingActive = !prefs.getBoolean("onboarding_done", false)
         defaultFolder = prefs.getString("default_folder", null)
@@ -293,9 +296,22 @@ class PitcherViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun renameTrack(track: Track, title: String, artist: String) {
-        repo.renameTrack(track.id, title, artist.ifBlank { null })
+        repo.renameTrack(track.id, title, artist)
         refreshTracks()
         if (current?.id == track.id) current = repo.getTrack(track.id)
+    }
+
+    /**
+     * Readies [track] for the save-as-file sheet from the Library: opens it if
+     * it is not open, and when it sits at the original, moves to its most
+     * recently kept pitch. False when it has no pitch to save.
+     */
+    fun openForExport(track: Track): Boolean {
+        if (current?.id != track.id) openTrack(track)
+        if (faderCents != 0) return true
+        val latest = variants.maxByOrNull { it.id } ?: return false
+        selectVariant(latest)
+        return true
     }
 
     fun deleteTrack(track: Track) {
@@ -744,6 +760,11 @@ class PitcherViewModel(app: Application) : AndroidViewModel(app) {
     fun changeHaptics(value: Boolean) {
         hapticsEnabled = value
         prefs.edit().putBoolean("haptics", value).apply()
+    }
+
+    fun changeSnap(value: Boolean) {
+        snapEnabled = value
+        prefs.edit().putBoolean("snap", value).apply()
     }
 
     fun changeFollowPlayhead(value: Boolean) {
