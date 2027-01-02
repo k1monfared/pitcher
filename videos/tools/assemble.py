@@ -12,7 +12,9 @@ The clips are joined with a short fade through black. The music starts at music_
 seconds into the song, fades in and out, sits at music_level (dB, loudness of the song
 before mixing, -20 is soft) and dips by itself whenever the narration speaks, so the
 words always stay clear. The result is loudness normalised to -14 LUFS, a common level
-for social video. Writes DIR/<id>.mp4 and DIR/<id>.vtt with the narration of every clip.
+for social video. Writes DIR/<id>.mp4, DIR/<id>.vtt with the narration of every clip, and
+DIR/<id>.credits.md, the music credit for the text of the page the video goes on
+(taken from credits.json next to the song). The credit never goes on the video itself.
 """
 import argparse
 import json
@@ -91,7 +93,16 @@ def build(spec_path, clips_dir, out_dir):
         offset += length
     (out_dir / f"{spec['id']}.vtt").write_text(
         "WEBVTT\n\n" + "\n\n".join(f"{vtt_time(a)} --> {vtt_time(b)}\n{t}" for a, b, t in cues) + "\n")
+    credits = music.parent / "credits.json"
+    info = json.loads(credits.read_text()).get(music.name) if credits.exists() else None
+    if info:
+        line = (f"Music: \"{info['title']}\" by {info['artist']}, from {info['album']} ({info['source']}), "
+                f"{info['licence']} ({info['licence_url']}).")
+    else:
+        line = f"Music: {music.name}. Add its title, artist and licence to {credits} to credit it."
+    (out_dir / f"{spec['id']}.credits.md").write_text(line + "\n")
     print(f"{out}: {total:.1f} s from {n} clips, music {music.name} at {level} dB before ducking")
+    print(line)
     return out
 
 

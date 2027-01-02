@@ -12,6 +12,7 @@ captions can change without filming again.
 | `tools/narrate.py` | Text to speech with Kokoro-82M, cached by line. |
 | `tools/assemble.py` | Joins a few clips into one Patreon video: fades through black between clips, a song underneath that fades in and out and dips by itself while the voice speaks, loudness at -14 LUFS, and one `.vtt` for the whole video. |
 | `posts/<id>.json` | One assembled video: which clips, which song, where in the song to start and how loud. |
+| `music/` | The two songs, their licence and `credits.json`. |
 | `PLAN.md` | The list of clips for pitcher, Metronome and ImgEdt. |
 | `../site/wiki/clips/` | Built clips (`.mp4`, `.vtt` subtitles, `.json` timings), shown on the guide pages. |
 | `fonts/` | Inter SemiBold for the captions (SIL Open Font License, see `Inter-LICENSE.txt`). |
@@ -46,12 +47,21 @@ somewhere else. The first build of a line takes a second or two; later builds re
 
 ## Assemble a Patreon video
 
-Put the song somewhere (for example `videos/music/`, which git ignores) and point a post at it:
+The songs are in `music/` with their credits in `music/credits.json` (both CC0, by HoliznaCC0).
+A post names its clips and one song:
 
 ```bash
 ~/.venvs/videos/bin/python videos/tools/assemble.py videos/posts/pitcher-tuner-demo.json --clips site/wiki/clips
 ```
 
-The music has to be yours to use on Patreon: your own, or a track whose licence allows it.
-Tested with a synthetic chord pad: the voice measured about -15 dB and the music about -22 dB
-in a gap between lines, and the whole video came out at -14.1 LUFS.
+Besides the video and its `.vtt`, this writes `<id>.credits.md`: one line crediting the song.
+**Put that line in the text of every page that shows the video** (the Patreon post, or any web
+page), anywhere on the page. It never goes on the video itself.
+
+`posts/pitcher-tuner-demo.mp4` is a built example: the tuner and keep clips, 84.3 s, with
+Sense Of Purpose underneath. Measured: voice about -14 dB, music about -22 dB in a gap between
+lines, -14.1 LUFS overall.
+
+Music: "Sense Of Purpose" and "Spring At Last" by HoliznaCC0, from
+[Spring at last (LOFI TAPE)](https://freemusicarchive.org/music/holiznacc0/spring-at-last-lofi-tape),
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).

@@ -25,4 +25,4 @@ android/captures/
 videos/.cache/
 videos/out/
 __pycache__/
-videos/music/
+!videos/music/*.mp3

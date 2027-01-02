@@ -1,7 +1,7 @@
 {
   "id": "pitcher-tuner-demo",
-  "clips": ["pitcher-tuner"],
-  "music": "videos/music/song.mp3",
+  "clips": ["pitcher-tuner", "pitcher-keep"],
+  "music": "videos/music/holiznacc0-sense-of-purpose.mp3",
   "music_start": 0,
   "music_level": -20
 }
